@@ -1,0 +1,39 @@
+## Objectif de l’exploration
+
+Cette section vise à explorer des projets existants et des solutions similaires
+afin de mieux comprendre les approches possibles pour la réalisation du projet.
+L’objectif n’est pas de reproduire ces projets, mais d’en tirer des apprentissages
+pertinents applicables au contexte du Projet.
+
+---
+
+## Types de projets explorés
+
+Les projets explorés portent principalement sur :
+- La motorisation de bureaux ou de tables ajustables
+- L’utilisation d’actionneurs linéaires
+- Le contrôle de moteurs à l’aide de microcontrôleurs
+- L’automatisation simple de mouvements mécaniques
+
+---
+
+## Projet 1 – Construction de A à Z d'un bureau ajustable (YouTube)
+
+**Source :** [DIY Stand up Desk](https://www.youtube.com/watch?v=GiV_JJyvJzY)  
+**Type :** Vidéo YouTube
+
+### Description du projet
+Construction de A à Z d'un bureau élévateur à l'aide de deux actionneurs linéaires 12v et d'un power supply 12v.
+
+### Éléments pertinents pour mon projet
+L'important à retenir est ce qu'il utilise pour le mouvement vertical de la table : 
+- Utilisation d’actionneurs linéaires pour le mouvement vertical.
+- Utilisation d'un power supply 12v pour alimenter les actionneurs linéaires.
+- Interface utilisateur simple : "Toggle Switch" pour activer les actionneurs linéaires. [Switch](https://www.ebay.ca/itm/284400431886)
+
+### Apprentissages retenus
+- Importance d'ajout de mesures de sécurité pour assurer la durabilité de la table élévatrice. (Il ne fixe pas les actionneurs directement à la table pour éviter de de la briser lors de la rétraction). 
+<img width="1958" height="1011" alt="image" src="https://github.com/user-attachments/assets/98a3d6b1-4dac-439f-b186-ff5c89ee083d" />
+
+
+---
