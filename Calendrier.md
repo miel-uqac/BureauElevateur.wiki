@@ -18,6 +18,7 @@ Un prototype fonctionnel permettant d’ajuster électroniquement la hauteur du 
 ## Architecture technique probable
 ### Électronique
 - Microcontrôleur (CircuitPython)
+  - Adafruit Feather ESP32-S3
 - Driver de moteur (H-Bridge ou contrôleur d’actionneur)
 - Boutons :
 - Monter
