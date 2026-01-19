@@ -37,3 +37,36 @@ L'important à retenir est ce qu'il utilise pour le mouvement vertical de la tab
 
 
 ---
+
+## Projet 2 – Explication du fonctionnement d'un actionneur linéaire  (YouTube)
+
+**Source :** [Linear actuator 101](https://youtu.be/hpZl77cYBxo?si=dqCQ5XHcWU0Z1o1I)  
+**Type :** Vidéo YouTube
+
+### Description du projet
+Démonstration d'intrégration d'actionneur linéaires aux projet DIY
+
+### Éléments pertinents pour mon projet
+- L'utilisation d'une "Momentary rocker" switch permet d'augmenter la sécurité en évitant à l'interrupteur de rester coincé en mode monter ou descendre.
+- S'assurer d'avoir un un power supply avec un ampérage suffisant pour alimenter l'actionneur linéaire.
+
+---
+
+## Projet 3 - Contrôle d'un actionneur linéaire avec microcontrôleur Arduino et un "Relay board". (Youtube)
+
+**Source :** [Controlling a Linear Actuator with an Arduino and Relay](https://youtu.be/J1VMrT2P0Ac?si=FZLR9R_VHsuySgBT)  
+**Type :** Vidéo YouTube
+
+### Description du projet
+Utilisation d'un microcontrôleur Arduino et d'une carte de relais pour contrôler un actionneur linéaire.
+
+### Apprentissages retenus
+Brancher l'actionneur directement sur le microcontrôleur ne fonctionnerais pas. 
+
+**Un driver moteur est nécessaire afin de permettre au microcontrôleur,
+qui fonctionne à faible tension et faible courant, de contrôler un
+actionneur linéaire nécessitant une alimentation plus élevée.
+Le driver assure l’interface entre la logique logicielle et la puissance
+électrique requise par le moteur.**
+
+
