@@ -8,6 +8,42 @@ _**Ceci est une version préliminaire qui pourra être modifié au cours du proj
 
 ---
 
+## Technologies envisagées
+- Microcontrôleur compatible Python (ex. CircuitPython – Adafruit)
+- Composants électroniques pour le contrôle moteur
+- Actionneur linéaire ou moteur électrique
+- Boutons physiques pour l’interface utilisateur
+- Alimentation sécurisée adaptée au système
+
+## Résultat attendu
+Un prototype fonctionnel permettant d’ajuster électroniquement la hauteur du bureau de façon fiable, sécuritaire et reproductible.
+
+***
+
+# Architecture technique probable
+## Électronique
+- Microcontrôleur (CircuitPython)
+  - Adafruit Feather ESP32-S3
+- Driver de moteur (H-Bridge ou contrôleur d’actionneur)
+- Boutons :
+- Monter
+- Descendre
+- Alimentation (12V ou 24V selon l’actionneur)
+- Fins de course (optionnel)
+
+## Logiciel (Python)
+- Lecture des boutons
+- Gestion du moteur (sens + arrêt)
+- Sécurité (éviter surcharge / mouvement continu)
+- Tests unitaires simples
+
+## Mécanique
+- Fixation de l’actionneur
+- Adaptation au mécanisme existant
+- Tests de charge et de stabilité
+
+---
+
 ## Vue d’ensemble du système
 
 Le système est conçu autour d’un microcontrôleur programmable en Python,
