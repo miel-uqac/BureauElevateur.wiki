@@ -69,4 +69,11 @@ actionneur linéaire nécessitant une alimentation plus élevée.
 Le driver assure l’interface entre la logique logicielle et la puissance
 électrique requise par le moteur.**
 
+---
 
+## Tutoriel Circuit Python -  (Youtube)
+
+**Source :** [CircuitPython Tutorial](https://youtu.be/opes_7Uf49U?si=heF6909gv5Zp5XID)  
+**Type :** Vidéo YouTube
+
+Le créateur fait un turotiel CircuitPyhton qui me sera utile quand je vais commencencer avec ce language. Circuit Python sera probablement utilisé pour programmer le micro-contrôleur Adafruit.
