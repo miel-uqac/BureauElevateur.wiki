@@ -24,7 +24,7 @@ Un prototype fonctionnel permettant d’ajuster électroniquement la hauteur du 
 - Monter
 - Descendre
 - Alimentation (12V ou 24V selon l’actionneur)
-- Fins de course (optionnel mais très bon académiquement)
+- Fins de course (optionnel)
 
 ### Logiciel (Python)
 - Lecture des boutons
