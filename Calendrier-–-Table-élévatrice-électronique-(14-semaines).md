@@ -1,42 +1,6 @@
 # Objectif du projet
 Transformer une table élévatrice mécanique (réglage manuel) en une table élévatrice électronique, permettant l’ajustement de la hauteur à l’aide d’un système motorisé contrôlé par un microcontrôleur programmable (Python), avec une interface simple composée de boutons monter et descendre.
 
-## Technologies envisagées
-- Microcontrôleur compatible Python (ex. CircuitPython – Adafruit)
-- Composants électroniques pour le contrôle moteur
-- Actionneur linéaire ou moteur électrique
-- Boutons physiques pour l’interface utilisateur
-- Alimentation sécurisée adaptée au système
-
-## Résultat attendu
-Un prototype fonctionnel permettant d’ajuster électroniquement la hauteur du bureau de façon fiable, sécuritaire et reproductible.
-
-***
-
-# Architecture technique probable
-## Électronique
-- Microcontrôleur (CircuitPython)
-  - Adafruit Feather ESP32-S3
-- Driver de moteur (H-Bridge ou contrôleur d’actionneur)
-- Boutons :
-- Monter
-- Descendre
-- Alimentation (12V ou 24V selon l’actionneur)
-- Fins de course (optionnel)
-
-## Logiciel (Python)
-- Lecture des boutons
-- Gestion du moteur (sens + arrêt)
-- Sécurité (éviter surcharge / mouvement continu)
-- Tests unitaires simples
-
-## Mécanique
-- Fixation de l’actionneur
-- Adaptation au mécanisme existant
-- Tests de charge et de stabilité
-
----
-
 # Calendrier de travail
 
 ## Semaine 1 – Analyse du projet et définition des besoins
