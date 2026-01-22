@@ -1,22 +1,20 @@
-# Planification du projet – Table élévatrice électronique (14 semaines)
-
-## Objectif du projet
+# Objectif du projet
 Transformer une table élévatrice mécanique (réglage manuel) en une table élévatrice électronique, permettant l’ajustement de la hauteur à l’aide d’un système motorisé contrôlé par un microcontrôleur programmable (Python), avec une interface simple composée de boutons monter et descendre.
 
-### Technologies envisagées
+## Technologies envisagées
 - Microcontrôleur compatible Python (ex. CircuitPython – Adafruit)
 - Composants électroniques pour le contrôle moteur
 - Actionneur linéaire ou moteur électrique
 - Boutons physiques pour l’interface utilisateur
 - Alimentation sécurisée adaptée au système
 
-### Résultat attendu
+## Résultat attendu
 Un prototype fonctionnel permettant d’ajuster électroniquement la hauteur du bureau de façon fiable, sécuritaire et reproductible.
 
 ***
 
-## Architecture technique probable
-### Électronique
+# Architecture technique probable
+## Électronique
 - Microcontrôleur (CircuitPython)
   - Adafruit Feather ESP32-S3
 - Driver de moteur (H-Bridge ou contrôleur d’actionneur)
@@ -26,22 +24,22 @@ Un prototype fonctionnel permettant d’ajuster électroniquement la hauteur du 
 - Alimentation (12V ou 24V selon l’actionneur)
 - Fins de course (optionnel)
 
-### Logiciel (Python)
+## Logiciel (Python)
 - Lecture des boutons
 - Gestion du moteur (sens + arrêt)
 - Sécurité (éviter surcharge / mouvement continu)
 - Tests unitaires simples
 
-### Mécanique
+## Mécanique
 - Fixation de l’actionneur
 - Adaptation au mécanisme existant
 - Tests de charge et de stabilité
 
 ---
 
-## Calendrier de travail
+# Calendrier de travail
 
-### Semaine 1 – Analyse du projet et définition des besoins
+## Semaine 1 – Analyse du projet et définition des besoins
 **Objectif :**
 Comprendre le problème et définir clairement le projet.
 
@@ -55,9 +53,7 @@ Comprendre le problème et définir clairement le projet.
 - Description détaillée du projet
 - Liste des fonctionnalités
 
----
-
-### Semaine 2 – Assemblage et analyse du système existant
+## Semaine 2 – Assemblage et analyse du système existant
 **Objectif :**
 Comprendre le fonctionnement mécanique réel de la table élévatrice.
 
@@ -73,9 +69,7 @@ Comprendre le fonctionnement mécanique réel de la table élévatrice.
 - Liste des contraintes mécaniques
 - Documentation visuelle intégrée au Wiki
 
----
-
-### Semaine 3 – Introduction à l’électronique et aux microcontrôleurs
+## Semaine 3 – Introduction à l’électronique et aux microcontrôleurs
 **Objectif :**
 Acquérir les notions de base en électronique nécessaires au projet.
 
@@ -88,14 +82,14 @@ La possession du microcontôleur et autres composants non obligatoire/nécessair
 - Compréhension du rôle d’un microcontrôleur dans un système embarqué
 - Découverte de l’écosystème Adafruit
 - Lecture de documentation et de tutoriels pour débutants
+- Choix de l'actionneur linéaire
+- Prises de mesure des pièces et environnement
 
 **Livrables :**
 - Résumé des notions d’électronique apprises
 - Glossaire des concepts clés utilisés dans le projet
 
----
-
-### Semaine 4 – Prise en main de CircuitPython
+## Semaine 4 – Prise en main de CircuitPython
 **Objectif :**
 Se familiariser avec la programmation embarquée en Python.
 
@@ -113,9 +107,7 @@ Se familiariser avec la programmation embarquée en Python.
 - Premiers scripts CircuitPython fonctionnels
 - Documentation des apprentissages et difficultés rencontrées
 
----
-
-### Semaine 5 – Interaction avec des composants simples
+## Semaine 5 – Interaction avec des composants simples
 **Objectif :**
 Interagir avec des composants électroniques de base.
 
@@ -136,9 +128,7 @@ Interagir avec des composants électroniques de base.
 - Code permettant de gérer des entrées physiques
 - Schéma conceptuel des connexions
 
----
-
-### Semaine 6 – Étude et choix du système de motorisation
+## Semaine 6 – Étude et choix du système de motorisation
 **Objectif :**
 Déterminer comment produire le mouvement vertical.
 
@@ -155,9 +145,7 @@ Aucun matériel supplémentaire
 - Justification du choix de l’actionneur
 - Description du fonctionnement attendu
 
----
-
-### Semaine 7 – Conception de l’architecture du système
+## Semaine 7 – Conception de l’architecture du système
 **Objectif :**
 Définir l’architecture globale du projet.
 
@@ -179,9 +167,7 @@ Commander
 - Diagramme d’architecture du système
 - Liste des risques et solutions envisagées
 
----
-
-### Semaine 8 – Prototypage électronique initial
+## Semaine 8 – Prototypage électronique initial
 **Objectif :**
 Assembler un premier prototype électronique sans charge mécanique.
 
@@ -203,9 +189,7 @@ Assembler un premier prototype électronique sans charge mécanique.
 - Prototype électronique fonctionnel
 - Notes de tests et ajustements
 
----
-
-### Semaine 9 – Programmation du contrôle de mouvement
+## Semaine 9 – Programmation du contrôle de mouvement
 **Objectif :**
 Implémenter la logique complète de montée et de descente.
 
@@ -223,9 +207,7 @@ Implémenter la logique complète de montée et de descente.
 - Code fonctionnel et commenté
 - Description de la logique de contrôle
 
----
-
-### Semaine 10 – Intégration mécanique du système
+## Semaine 10 – Intégration mécanique du système
 **Objectif :**
 Relier le système électronique à la table élévatrice.
 
@@ -245,9 +227,7 @@ Relier le système électronique à la table élévatrice.
 - Table partiellement fonctionnelle
 - Documentation des modifications apportées
 
----
-
-### Semaine 11 – Tests en conditions réelles
+## Semaine 11 – Tests en conditions réelles
 **Objectif :**
 Valider le comportement du système avec charge.
 
@@ -266,9 +246,7 @@ Valider le comportement du système avec charge.
 - Résultats de tests documentés
 - Liste des améliorations nécessaires
 
----
-
-### Semaine 12 – Stabilisation, sécurité et validation du prototype
+## Semaine 12 – Stabilisation, sécurité et validation du prototype
 **Objectif :**
 S’assurer que le prototype de base est fiable, sécuritaire et conforme aux objectifs initiaux.
 
@@ -283,10 +261,7 @@ S’assurer que le prototype de base est fiable, sécuritaire et conforme aux ob
 - Prototype stable et fonctionnel
 - Documentation des mesures de sécurité et de fiabilité
 
-
----
-
-### Semaine 13 – Exploration de fonctionnalités optionnelles
+## Semaine 13 – Exploration de fonctionnalités optionnelles
 **Objectif :**
 Explorer des fonctionnalités supplémentaires si le prototype de base est entièrement fonctionnel.
 
@@ -307,9 +282,7 @@ Explorer des fonctionnalités supplémentaires si le prototype de base est enti�
 - Fonctionnalité optionnelle implémentée ou prototype logiciel
 - Documentation des choix et limites rencontrées
 
----
-
-### Semaine 14 – Bilan, documentation finale et perspectives
+## Semaine 14 – Bilan, documentation finale et perspectives
 **Objectif :**
 Analyser le projet dans son ensemble et proposer des pistes d’évolution.
 
@@ -324,15 +297,11 @@ Analyser le projet dans son ensemble et proposer des pistes d’évolution.
 - Bilan final documenté
 - Section "Perspectives et améliorations futures" dans la Wiki
 
----
-
 ## Planification du matériel
 
 Le matériel est commandé de façon progressive afin de soutenir la courbe
 d’apprentissage et de limiter les risques liés aux erreurs de conception.
 Chaque composant est acquis seulement lorsque son utilité est clairement définie.
-
----
 
 ## Fonctionnalités optionnelles (extension du projet - Semaine 13)
 
@@ -343,14 +312,6 @@ logiciels du projet.
 Ces fonctionnalités ne font pas partie des objectifs principaux et seront
 implémentées uniquement si le prototype de base est entièrement fonctionnel.
 
-### Exemples de fonctionnalités optionnelles
-
-- Ajout d’un temporisateur logiciel permettant au bureau de se relever
-  automatiquement après une période prolongée en position basse
-  (ex. 30 minutes), afin d’encourager de meilleures habitudes de travail.
-
-- Personnalisation du comportement du système (temps, seuils, activation ou non
-  de la fonctionnalité automatique).
 
 
 
