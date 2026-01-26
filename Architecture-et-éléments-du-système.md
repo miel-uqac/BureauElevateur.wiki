@@ -82,3 +82,5 @@ Utilité :
 - Améliorer la sécurité du système
 - Réduire les risques de dommages mécaniques
 
+# Mesures et contraintes
+
