@@ -1,12 +1,57 @@
 # Objectif de la page
 
-Cette page décrit l’architecture générale du système développé dans le cadre
+Cette page décrit l’architecture générale du système déjà existant (Charge accepté, système de montée/descente, ressort à gaz) et celui qui sera développé dans le cadre
 du projet. Elle présente les différents composants matériels et logiciels,
 ainsi que leurs interactions, de l’ordinateur jusqu’à l’actionneur linéaire.
 
 _**Ceci est une version préliminaire qui pourra être modifié au cours du projet et des apprentissages fait par l'étudiant.**_
 
-# Technologies envisagées
+# Description du mécanisme existant
+## Brève description de la table avant les modifications :
+- Table à hauteur réglable
+- Mécanisme de ressort à gas
+- Usage pour matériel de bureau (ordinateur, livres, etc.)
+- Poignée utilisée pour activer le ressort à gas
+- Monter la table : 
+  - Appuyer sur poignée
+- Baisser la table : 
+  - Appuyer sur poignée + peser la table vers le bas
+![daf202b5-35d8-4350-a8be-38f82b362d68](https://github.com/user-attachments/assets/23917ace-90c1-4ba1-b36e-c326f4d890b9)
+
+# Mesures et contraintes
+- La table d'origine supporte 33 livres de charge
+- Plateau du clavier peut supporter 4.4 livres
+- Au total la table doit pouvoir supporter 37.4 livres 
+
+## Ressort à gas (modèle : KQ10/27-75-304-800n)
+- longueure totale : 12 3/4″ (304mm de trou à trou)
+- longueure rétracté : 10 1/8" (257mm)
+- Course du ressort : 3" (75mm)
+- Force de 800N (Newton)
+
+Selon mes observations et les informations retrouvées sur le web. La hauteur possible de la table est limité à la longueure d'extension du ressort et non à un limiteur/arrêt de sécurité quelconque.
+
+<img width="751" height="930" alt="Ressort à gas plan" src="https://github.com/user-attachments/assets/451688d4-1d41-40b5-8fec-fef998a7c20e" />
+
+# Solutions à adopter
+
+## Actioneur linéaire
+Pour cette solution, il faut accepter la possibilité de devoir créer de nouveaux point d'ancrage pour fixer l'actionneur linéaire puisqu'il pourrais être difficile d'en trouver un qui fit parfaitement dans les ancrages actuels.
+
+Critères de l'actionneur linéaire : 
+- Capacité de soutenir une charge de 37.4 livres pour conserver le standard du système d'origine.
+- 12v
+- Force de 800 Newton (force actuelle du ressort à gaz)
+- Course(longueure d'extension) entre 75-100mm
+- Longueure totale d'environ 304 mm
+- Fin de course interne (optionnel)
+
+_**Il est également nécessaire que l'actionneur qui sera utilisé possède la force requise pour abaisser la table**_, cela parce que la version d'origine dépend de la pression appliqué sur la table par l'utilisateur pour l'abaisser.
+### Enjeu possible
+Important de vérifier la taille de l'actionneur. Celui-ci doit avoir assez de place lorsque la table est complètement abaissé. 
+
+
+# Nouveau système : Technologies envisagées
 - Microcontrôleur compatible Python (ex. CircuitPython – Adafruit)
 - Composants électroniques pour le contrôle moteur
 - Actionneur linéaire ou moteur électrique
@@ -81,36 +126,3 @@ Utilité :
 - Empêcher un mouvement au-delà des limites mécaniques
 - Améliorer la sécurité du système
 - Réduire les risques de dommages mécaniques
-
-# Description du mécanisme existant
-## Brève description de la table avant les modifications :
-- Table à hauteur réglable
-- Mécanisme de ressort à gas
-- Usage pour matériel de bureau (ordinateur, livres, etc.)
-- Poignée utilisée pour activer le ressort à gas
-- Monter la table : 
-  - Appuyer sur poignée
-- Baisser la table : 
-  - Appuyer sur poignée + peser la table vers le bas
-![daf202b5-35d8-4350-a8be-38f82b362d68](https://github.com/user-attachments/assets/23917ace-90c1-4ba1-b36e-c326f4d890b9)
-
-# Mesures et contraintes
-- La table d'origine supporte 33 livres de charge
-
-## Ressort à gas (modèle : KQ10/27-75-304-800n)
-- longueure totale : 12 3/4″ (304mm de trou à trou)
-- longueure rétracté : 10 1/8" 
-- Course du ressort : 3" (75mm)
-- Force de 800N (Newton)
-
-Selon mes observations et les informations retrouvées sur le web. La hauteur possible de la table est limité à la longueure d'extension du ressort et non à un limiteur quelconque.
-
-<img width="751" height="930" alt="Ressort à gas plan" src="https://github.com/user-attachments/assets/451688d4-1d41-40b5-8fec-fef998a7c20e" />
-
-# Solutions à adopter
-
-Si on veux utiliser un actionneur linéaire pour remplacer le ressort à gas actuel. Il est nécessaire qu'il puisse soutenir une charge de 33 livres pour conserver le standard du système d'origine.
-
-_**Il faut aussi que l'actionneur qui sera utilisé aura la force requise pour abaisser la table**_, cela parce que la version d'origine dépend de la pression appliqué sur la table par l'utilisateur pour l'abaisser.
-
-
