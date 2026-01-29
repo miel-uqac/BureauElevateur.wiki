@@ -12,10 +12,11 @@ _**Ceci est une version préliminaire qui pourra être modifié au cours du proj
 - Mécanisme de ressort à gas
 - Usage pour matériel de bureau (ordinateur, livres, etc.)
 - Poignée utilisée pour activer le ressort à gas
-- Monter la table : 
-  - Appuyer sur poignée
-- Baisser la table : 
-  - Appuyer sur poignée + peser la table vers le bas
+Le système fonctionne comme ceci : 
+ - le ressort à gaz (800 N) fournit l’assistance
+ - le levier sert à déverrouiller (sinon la table ne bouge pas)
+ - quand tu relâches le levier, la table se verrouille à la hauteur
+
 ![daf202b5-35d8-4350-a8be-38f82b362d68](https://github.com/user-attachments/assets/23917ace-90c1-4ba1-b36e-c326f4d890b9)
 
 # Mesures et contraintes
@@ -31,7 +32,7 @@ _**Ceci est une version préliminaire qui pourra être modifié au cours du proj
 
 Selon mes observations et les informations retrouvées sur le web. La hauteur possible de la table est limité à la longueure d'extension du ressort et non à un limiteur/arrêt de sécurité quelconque.
 
-<img width="751" height="930" alt="Ressort à gas plan" src="https://github.com/user-attachments/assets/451688d4-1d41-40b5-8fec-fef998a7c20e" />
+<img width="771" height="917" alt="Capture d’écran 2026-01-29 084046" src="https://github.com/user-attachments/assets/d893d5aa-921e-486d-9f13-8cae953ed7af" />
 
 # Solutions à adopter
 
@@ -46,15 +47,20 @@ Critères de l'actionneur linéaire :
 - Longueure totale d'environ 304 mm
 - Fin de course interne (optionnel)
 
-_**Il est également nécessaire que l'actionneur qui sera utilisé possède la force requise pour abaisser la table**_, cela parce que la version d'origine dépend de la pression appliqué sur la table par l'utilisateur pour l'abaisser.
+_**Il est également nécessaire que l'actionneur qui sera utilisé possède la force requise pour abaisser la table**_. La version d'origine dépend de la pression appliqué sur la table par l'utilisateur pour l'abaisser.
+
 ### Enjeu possible
 Important de vérifier la taille de l'actionneur, est-ce que celui-ci peut **physiquement** rentrer? Il doit avoir assez de place lorsque la table est complètement abaissé. Dépendaemment de l'actionneur, ceux-ci peuvent avoir une tête (moteur) plus grosse.
 
 Le vrai défi est d’avoir en même temps :
 - course courte ET
-- retracted length très courte (~235 mm) ET
+- longueure rétracté très courte (~235 mm) ET
 - force élevée (≥ 1000 N)
 
+## Motoriser le déverrouillage + traction pour la descente
+Cette solution consiste à conserver le ressort existant et à motoriser le mécanisme de déverrouillage à l’aide d’un actionneur de faible puissance. Le ressort aurait ainsi continué à fournir l’assistance nécessaire à la montée de la table. Un système supplémentaire aurait été requis afin de permettre la descente sans charge et de contrôler la vitesse du mouvement. Par exemple l'intégration d'un mini-treuil et d'un système de poulie.
+
+Bien que cette solution présente des avantages en termes d’intégration mécanique, la complexité supplémentaire liée au contrôle du câble et à la synchronisation des sous-systèmes rend cette un option moins favorable.
 
 # Nouveau système : Technologies envisagées
 - Microcontrôleur compatible Python (ex. CircuitPython – Adafruit)
