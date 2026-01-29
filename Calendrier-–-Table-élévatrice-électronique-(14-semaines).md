@@ -92,7 +92,7 @@ Interagir avec des composants électroniques de base.
 - Code permettant de gérer des entrées physiques
 - Schéma conceptuel des connexions
 
-## Semaine 6 – Étude et choix du système de motorisation
+## Semaine 6 – Étude et choix du système de motorisation  **À revoir**
 **Objectif :**
 Déterminer comment produire le mouvement vertical.
 
