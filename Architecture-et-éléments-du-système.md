@@ -24,8 +24,8 @@ _**Ceci est une version préliminaire qui pourra être modifié au cours du proj
 - Au total la table doit pouvoir supporter 37.4 livres 
 
 ## Ressort à gas (modèle : KQ10/27-75-304-800n)
-- longueure totale : 12 3/4″ (304mm de trou à trou)
-- longueure rétracté : 10 1/8" (257mm)
+- longueure totale : 12″ (304mm de trou à trou)
+- longueure rétracté : 9 1/4" (235mm)
 - Course du ressort : 3" (75mm)
 - Force de 800N (Newton)
 
@@ -48,7 +48,12 @@ Critères de l'actionneur linéaire :
 
 _**Il est également nécessaire que l'actionneur qui sera utilisé possède la force requise pour abaisser la table**_, cela parce que la version d'origine dépend de la pression appliqué sur la table par l'utilisateur pour l'abaisser.
 ### Enjeu possible
-Important de vérifier la taille de l'actionneur. Celui-ci doit avoir assez de place lorsque la table est complètement abaissé. 
+Important de vérifier la taille de l'actionneur, est-ce que celui-ci peut **physiquement** rentrer? Il doit avoir assez de place lorsque la table est complètement abaissé. Dépendaemment de l'actionneur, ceux-ci peuvent avoir une tête (moteur) plus grosse.
+
+Le vrai défi est d’avoir en même temps :
+- course courte ET
+- retracted length très courte (~235 mm) ET
+- force élevée (≥ 1000 N)
 
 
 # Nouveau système : Technologies envisagées
