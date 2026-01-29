@@ -29,3 +29,31 @@ Cette page décrit l’architecture générale du système déjà existant (Char
 Selon mes observations et les informations retrouvées sur le web. La hauteur possible de la table est limité à la longueure d'extension du ressort et non à un limiteur/arrêt de sécurité quelconque.
 
 <img width="771" height="917" alt="Capture d’écran 2026-01-29 084046" src="https://github.com/user-attachments/assets/d893d5aa-921e-486d-9f13-8cae953ed7af" />
+
+# Solutions possibles
+
+## Actioneur linéaire
+Pour cette solution, il faut accepter la possibilité de devoir créer de nouveaux point d'ancrage pour fixer l'actionneur linéaire puisqu'il pourrais être difficile d'en trouver un qui fit parfaitement dans les ancrages actuels.
+
+Critères de l'actionneur linéaire : 
+- Capacité de soutenir une charge de 37.4 livres pour conserver le standard du système d'origine.
+- 12v
+- Force de 800 Newton (force actuelle du ressort à gaz)
+- Course(longueure d'extension) entre 75-100mm
+- Longueure totale d'environ 304 mm
+- Fin de course interne (optionnel)
+
+_**Il est également nécessaire que l'actionneur qui sera utilisé possède la force requise pour abaisser la table**_. La version d'origine dépend de la pression appliqué sur la table par l'utilisateur pour l'abaisser.
+
+### Enjeu possible
+Important de vérifier la taille de l'actionneur, est-ce que celui-ci peut **physiquement** rentrer? Il doit avoir assez de place lorsque la table est complètement abaissé. Dépendaemment de l'actionneur, ceux-ci peuvent avoir une tête (moteur) plus grosse.
+
+Le vrai défi est d’avoir en même temps :
+- course courte ET
+- longueure rétracté très courte (~235 mm) ET
+- force élevée (≥ 1000 N)
+
+## Motoriser le déverrouillage + traction pour la descente
+Cette solution consiste à conserver le ressort existant et à motoriser le mécanisme de déverrouillage à l’aide d’un actionneur de faible puissance. Le ressort aurait ainsi continué à fournir l’assistance nécessaire à la montée de la table. Un système supplémentaire aurait été requis afin de permettre la descente sans charge et de contrôler la vitesse du mouvement. Par exemple l'intégration d'un mini-treuil et d'un système de poulie.
+
+Bien que cette solution présente des avantages en termes d’intégration mécanique, la complexité supplémentaire liée au contrôle du câble et à la synchronisation des sous-systèmes rend cette un option moins favorable.
