@@ -53,6 +53,10 @@ Le vrai défi est d’avoir en même temps :
 - longueure rétracté très courte (~235 mm) ET
 - force élevée (≥ 1000 N)
 
+### Actionneurs possibles
+
+https://ca.robotshop.com/products/actuonix-75mm-1651-p8-micro-linear-stepper-actuator?gad_source=1&gad_campaignid=20159687494&gbraid=0AAAAAD_f_xyhYLJmIMjYQVkuOS2ITR1SK&gclid=Cj0KCQiAp-zLBhDkARIsABcYc6v-5WjVXhmQ_54yIU5g4b_SB_Cuh3DEnj4hcysV2h3F6JkKVpMq2B0aAnhCEALw_wcB
+
 ## Motoriser le déverrouillage + traction pour la descente
 Cette solution consiste à conserver le ressort existant et à motoriser le mécanisme de déverrouillage à l’aide d’un actionneur de faible puissance. Le ressort aurait ainsi continué à fournir l’assistance nécessaire à la montée de la table. Un système supplémentaire aurait été requis afin de permettre la descente sans charge et de contrôler la vitesse du mouvement. Par exemple l'intégration d'un mini-treuil et d'un système de poulie.
 
