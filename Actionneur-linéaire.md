@@ -1,1 +1,0 @@
-Documentation et choix de l'actionneur linéaire
