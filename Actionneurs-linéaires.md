@@ -8,6 +8,6 @@ leur pertinence par rapport aux contraintes mécaniques et techniques du projet.
 
 Les pages suivantes détaillent les différents aspects liés aux actionneurs
 linéaires :
-- [[Documentation - Thermes techniques actionneurs linéaires]]  
+- [[Documentation – Termes techniques des actionneurs linéaires]]  
   Explique les principaux paramètres techniques présents dans une fiche
   produit des actionneurs linéaires et leur signification.
