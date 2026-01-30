@@ -47,4 +47,4 @@
 ### Évaluation pour le projet
 - **Compatible :** Probablement
 - **Commentaire :**  
-  Excellent candidat, force suffisante, besoin d'intégration de fin de course.
+  Excellent candidat, force suffisante, intégration de fin de course très important au système puisque l'actionneur est très puissant.
