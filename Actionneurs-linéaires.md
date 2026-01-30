@@ -1,0 +1,13 @@
+# Objectif de cette section
+Cette section regroupe l’ensemble de la documentation liée aux actionneurs linéaires
+dans le cadre du projet de table élévatrice électronique.  
+Elle vise à comprendre leur fonctionnement, les critères de sélection, ainsi que
+leur pertinence par rapport aux contraintes mécaniques et techniques du projet.
+
+# Pages associées
+
+Les pages suivantes détaillent les différents aspects liés aux actionneurs
+linéaires :
+- [[Documentation – Lecture d’une fiche technique d’actionneur]]  
+  Explique les principaux paramètres techniques présents dans une fiche
+  produit des actionneurs linéaires et leur signification.
