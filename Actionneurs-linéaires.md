@@ -12,5 +12,6 @@ linéaires :
   Explique les principaux paramètres techniques présents dans une fiche
   produit des actionneurs linéaires et leur signification.
 - [[Documentation – Critères importants pour le choix de l'actionneur]]
+  Cette page énumère et explique les critères à prendre en considération pour le choix de l'actionneur.
 - [[Documentation – Meilleurs choix d'actionneurs linéaires]] 
   Contient la liste des 3 meilleurs choix d'actionneurs linéaire pour la résussite du projet. 
