@@ -19,6 +19,8 @@
 
 # Actionneur #1 – [Actionneur linéaire VEVOR 12 V, 100 mm]
 
+<img width="596" height="579" alt="Capture d’écran 2026-01-29 212938" src="https://github.com/user-attachments/assets/b038a3d7-1472-4d7c-8f89-e2c16767e8e1" />
+
 **Lien produit :**  
 [l'actionneur VEVOR](https://www.vevor.ca/linear-actuator-c_44437/vevor-linear-actuator-12v-4-inch-high-load-330lbs-1500n-linear-actuator-0-19-s-linear-motion-actuator-with-mounting-bracket-and-ip54-protection-p_010907137841)
 
