@@ -65,13 +65,27 @@ Le rapport d’engrenage indique la réduction entre le moteur et le mécanisme 
 - Un rapport élevé (ex : 35:1) augmente la force mais réduit la vitesse.
 - Un rapport faible (ex: 2:1) augmente la vitesse mais réduit la force disponible.
 
-## 3.3** Back-drive force**
+## 3.3 Max Force (lifted): 50 N
+Force maximale que l’actionneur peut exercer en mouvement.
+
+## 3.4** Back-drive force**
 La force de back-drive correspond à la force nécessaire pour déplacer l’actionneur
 lorsqu’il n’est pas alimenté.
 
 **Importance :**
 - Une faible back-drive force signifie que la charge peut déplacer l’actionneur.
 - Une forte back-drive force permet un meilleur maintien de position.
+
+## 3.5 Peak Power Point:
+Point de fonctionnement où la puissance mécanique fournie est maximale.
+
+**Signification : (ex : 50 N at 16 mm/s)**
+- L’actionneur délivre 50 N
+- À une vitesse de 16 mm/s
+- À ce point, le produit force × vitesse est maximal
+
+## 3.6 Peak Efficiency Point
+Point de fonctionnement où l’actionneur est le plus efficace énergétiquement.
 
 # 4. Paramètres électriques
 
