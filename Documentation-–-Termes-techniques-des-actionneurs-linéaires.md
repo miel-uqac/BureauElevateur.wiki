@@ -2,8 +2,6 @@
 Cette page vise à expliquer les principaux critères techniques utilisés pour décrire
 un actionneur linéaire. Elle a pour objectif de faciliter la compréhension des fiches
 techniques et d’aider au choix d’un actionneur adapté aux besoins du projet.
-## Pages associées
-- [[Liste d'actionneurs linéaires]]
 
 # 1. Qu’est-ce qu’un actionneur linéaire
 Un actionneur linéaire est un dispositif électromécanique qui transforme un mouvement
