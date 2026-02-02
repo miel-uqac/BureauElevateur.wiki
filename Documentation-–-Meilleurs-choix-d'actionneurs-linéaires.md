@@ -10,7 +10,7 @@
 | Back-drive force | Suffisamment élevée | Empêche la table de descendre lorsque l’actionneur n’est pas alimenté |
 | Vitesse | ~5 à 15 mm/s | Favorise un mouvement contrôlé et sécuritaire |
 | Tension d’alimentation | 12 V DC | Compatible avec une alimentation simple et sécuritaire |
-| Courant de décrochage | Compatible avec le driver moteur | Évite la surchauffe et les défaillances électriques |
+| Courant de décrochage (stall current) | Compatible avec le driver moteur | Évite la surchauffe et les défaillances électriques |
 | Fins de course | Intégrées ou ajoutables | Protègent le mécanisme si la course est supérieure à celle du ressort |
 | Charge latérale max | Faible ou montage limitant les efforts | Les actionneurs ne sont pas conçus pour supporter des forces latérales |
 | Documentation | Fiche technique claire | Indispensable pour justifier les choix techniques |
@@ -49,3 +49,36 @@
 - **Compatible :** Probablement
 - **Commentaire :**  
   Excellent candidat, force suffisante, intégration de fin de course très important au système puisque l'actionneur est très puissant.
+
+# Actionneur #2 - [Actuonix L16 Linear Actuator, 100mm, 150:1]
+
+
+
+**Lien produit :**  
+- [Actuonix 100mm](https://ca.robotshop.com/products/actuonix-l16-linear-actuator-100mm-1501-12v-w-limit-switches?qd=c9f0f65917f11fc1b8f87a81bdee90f1)
+- [Fiche technique](https://cdn.robotshop.com/media/f/fir/rb-fir-110/pdf/l16-datasheet.pdf?)
+
+### Caractéristiques principales
+| Critère | Valeur |
+|-------|--------|
+| Tension |12v |
+| Force dynamique |200N |
+| Force statique |250N |
+| Course |100mm |
+| Longueur rétractée |218mm |
+| Longueur maximale |318mm |
+| Vitesse |8mm/s |
+| Fins de course |oui |
+| Autres | |
+
+### Avantages
+- Contruction fine (assuré d'avoir la place nécessaire pour l'installé)
+- Fin de course intégré
+
+### Inconvénients
+- Les trous sont petits (non compatible avec l'arrangement actuel, modifications nécessaires)
+- Enjeu de force (est-ce assez puissant pour soulever la table?)
+
+### Évaluation pour le projet
+- **Compatible :** Oui / Partiellement / Non
+- **Commentaire :** Puisqu'il est un peu plus grand que la taille recommandé pour le projet(318 mm vs 305mm) des ajustement de fin de course risquent d'être nécessaires.
