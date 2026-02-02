@@ -25,6 +25,8 @@
 **Lien produit :**  
 [l'actionneur VEVOR](https://www.vevor.ca/linear-actuator-c_44437/vevor-linear-actuator-12v-4-inch-high-load-330lbs-1500n-linear-actuator-0-19-s-linear-motion-actuator-with-mounting-bracket-and-ip54-protection-p_010907137841)
 
+Version 1000 N -> [1000N](https://www.vevor.ca/linear-actuator-c_44437/vevor-12v-linear-actuator-4-inch-high-speed-0-6-s-linear-motion-actuator-225lbs-1000n-with-ip54-protection-mounting-bracket-for-lift-desk-recliner-chairs-window-door-opener-p_010882150411?currency=CAD&lang=fr)
+
 ### Caractéristiques principales
 | Critère | Valeur |
 |-------|--------|
