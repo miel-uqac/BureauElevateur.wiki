@@ -5,7 +5,7 @@
 | Course (Stroke) | ~75 mm (70–100 mm acceptable) | La course peut être plus longue, tant que la course + Longueure rétractée ≈ Longueure max |
 | Longueur rétractée | ≤ 235 mm (trou à trou) | Doit rentrer physiquement dans le mécanisme en position basse |
 | Longueur maximale | ~305 mm (trou à trou) | Doit permettre d’atteindre la hauteur maximale sans forcer |
-| Force dynamique (en mouvement) | **_Encore incertaint_** (En Newtons)| Force réellement disponible pour monter/descendre la table |
+| Force dynamique **ou** Max force lifted (en mouvement) | **_Encore incertaint_** (En Newtons)| Force réellement disponible pour monter/descendre la table |
 | Force statique | > force dynamique | Permet de maintenir la table à une hauteur donnée sans affaissement |
 | Back-drive force | Suffisamment élevée | Empêche la table de descendre lorsque l’actionneur n’est pas alimenté |
 | Vitesse | ~5 à 15 mm/s | Favorise un mouvement contrôlé et sécuritaire |
@@ -78,7 +78,42 @@
 ### Inconvénients
 - Les trous sont petits (non compatible avec l'arrangement actuel, modifications nécessaires)
 - Enjeu de force (est-ce assez puissant pour soulever la table?)
+  - Dans un mécanisme en ciseaux, la force requise à l’actionneur peut être significativement supérieure à la charge verticale, particulièrement près de la position basse. Un actionneur de 200 N risquerait de ne pas vaincre le seuil de démarrage (frottements + géométrie) et d’entrer en décrochage.
 
 ### Évaluation pour le projet
 - **Compatible :** Oui / Partiellement / Non
 - **Commentaire :** Puisqu'il est un peu plus grand que la taille recommandé pour le projet(318 mm vs 305mm) des ajustement de fin de course risquent d'être nécessaires.
+
+
+## Actionneur #3 – [Nom du modèle / Fabricant]
+
+**Lien produit :**  
+[URL du produit]
+
+### Caractéristiques principales
+| Critère | Valeur |
+|-------|--------|
+| Tension | |
+| Force dynamique | |
+| Force statique | |
+| Course | |
+| Longueur rétractée | |
+| Longueur maximale | |
+| Vitesse | |
+| Fins de course | |
+| Type de fixation | |
+| Autres | |
+
+### Avantages
+- 
+- 
+- 
+
+### Inconvénients
+- 
+- 
+- 
+
+### Évaluation pour le projet
+- **Compatible :** Oui / Partiellement / Non
+- **Commentaire :**  
