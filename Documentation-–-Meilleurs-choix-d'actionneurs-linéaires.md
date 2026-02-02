@@ -52,6 +52,8 @@ Version 1000 N -> [1000N](https://www.vevor.ca/linear-actuator-c_44437/vevor-12v
 - **Commentaire :**  
   Excellent candidat, force suffisante, intégration de fin de course très important au système puisque l'actionneur est très puissant.
 
+**Ces actionneurs sont publicisé exactement pour le type d''utilisation retrouvé dans le projet** 
+
 # Actionneur #2 - [Actuonix L16 Linear Actuator, 100mm, 150:1]
 
 
@@ -87,7 +89,7 @@ Version 1000 N -> [1000N](https://www.vevor.ca/linear-actuator-c_44437/vevor-12v
 - **Commentaire :** Puisqu'il est un peu plus grand que la taille recommandé pour le projet(318 mm vs 305mm) des ajustement de fin de course risquent d'être nécessaires.
 
 
-## Actionneur #3 – [Nom du modèle / Fabricant]
+## Actionneur #3 – [Actionneur linéaire Firgelli, 4" Stroke 150 lbs]
 
 **Lien produit :**  
 [URL du produit]
