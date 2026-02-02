@@ -92,7 +92,8 @@ Version 1000 N -> [1000N](https://www.vevor.ca/linear-actuator-c_44437/vevor-12v
 ## Actionneur #3 – [Actionneur linéaire Firgelli, 4" Stroke 150 lbs]
 
 **Lien produit :**  
-[URL du produit]
+[URL du produit](https://www.amazon.ca/MYFULLY-Actuator-Electric-Mounting-Brackets/dp/B0FDQ86CFL/ref=sr_1_9?)
+[](https://www.amazon.ca/MAOPINER-Actuator-Mounting-Recliner-Electric/dp/B091CFVSHQ/ref=sr_1_11?)
 
 ### Caractéristiques principales
 | Critère | Valeur |
