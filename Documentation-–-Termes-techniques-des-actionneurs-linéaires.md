@@ -21,6 +21,31 @@ sa position rentrée et sa position sortie.
 
 - Unité : millimètres (mm)
 
+### 2.1.1 Standards de course
+Les actionneurs linéaires sont généralement fabriqués avec des courses standardisées,
+plutôt qu’avec des valeurs continues sur mesure.
+
+**Courses courantes (selon les gammes) :**
+
+- **Gamme courte (robotique / précision)**  
+  20 mm, 30 mm, 50 mm, 75 mm, 100 mm  
+  → Fréquentes pour les petits actionneurs à faible ou moyenne force.
+
+- **Gamme standard (la plus répandue)**  
+  100 mm, 150 mm, 200 mm, 250 mm, 300 mm  
+  → Utilisées pour la majorité des applications industrielles légères et domestiques.
+
+- **Gamme longue (applications industrielles)**  
+  400 mm, 500 mm, 600 mm et plus.
+
+**À noter :**
+- Les courses intermédiaires (ex. 75 mm) sont moins courantes pour les actionneurs à
+  forte capacité de charge.
+- Il est fréquent de sélectionner un actionneur avec une course légèrement supérieure
+  à celle requise (ex. 100 mm) et de limiter la course à l’aide de fins de course ou
+  de butées mécaniques.
+- Cette approche est considérée comme une pratique standard en conception mécanique.
+
 ## 2.2 Force maximale (Dynamic Force / Lifted Force)
 La force maximale représente la force que l’actionneur peut exercer lorsqu’il est en
 mouvement.
