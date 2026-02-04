@@ -146,4 +146,5 @@ Version 1000 N -> [1000N](https://www.vevor.ca/linear-actuator-c_44437/vevor-12v
 - **Commentaire :**  Ceproduit sera restocké sur roboshop le 6 mars 2026
 
 
-[](https://ca.robotshop.com/products/actuonix-p16-p-linear-actuator-150mm-221-12v-w-potentiometer-feedback)
+[Actuonix](https://ca.robotshop.com/products/actuonix-p16-p-linear-actuator-150mm-221-12v-w-potentiometer-feedback)
+[](https://ca.robotshop.com/products/t16-micro-linear-actuator-100mm-2561-12v-potentiometer-feedback?qd=3b7d3d9774cbe8190f6dd44ae5bd6ab4)
