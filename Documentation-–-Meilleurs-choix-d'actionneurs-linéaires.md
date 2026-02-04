@@ -89,36 +89,33 @@ Version 1000 N -> [1000N](https://www.vevor.ca/linear-actuator-c_44437/vevor-12v
 - **Commentaire :** Puisqu'il est un peu plus grand que la taille recommandé pour le projet(318 mm vs 305mm) des ajustement de fin de course risquent d'être nécessaires.
 
 
-## Actionneur #3 – [Actionneur linéaire Firgelli, 4" Stroke 150 lbs]
+## Actionneur #3 – [Actionneur MAOPINER 100mm - Amazon]
+
+<img width="507" height="321" alt="Capture d’écran 2026-02-03 202032" src="https://github.com/user-attachments/assets/1d6033f8-cde7-419c-ace1-2aa8e0c90b07" />
 
 **Lien produit :**  
-[URL du produit](https://www.amazon.ca/MYFULLY-Actuator-Electric-Mounting-Brackets/dp/B0FDQ86CFL/ref=sr_1_9?)
-[](https://www.amazon.ca/MAOPINER-Actuator-Mounting-Recliner-Electric/dp/B091CFVSHQ/ref=sr_1_11?)
+[MAOPINER DC12V](https://www.amazon.ca/MAOPINER-Actuator-Mounting-Recliner-Electric/dp/B091CFVSHQ/?)
 
 ### Caractéristiques principales
 | Critère | Valeur |
 |-------|--------|
-| Tension | |
-| Force dynamique | |
-| Force statique | |
-| Course | |
-| Longueur rétractée | |
-| Longueur maximale | |
-| Vitesse | |
-| Fins de course | |
-| Type de fixation | |
+| Tension |12V |
+| Force dynamique |NA |
+| Force statique |900N |
+| Course |100mm |
+| Longueur rétractée |205mm |
+| Longueur maximale |305mm |
+| Vitesse |10mm/s |
+| Fins de course |oui |
 | Autres | |
 
 ### Avantages
-- 
-- 
-- 
+- Longeure max exactement comme celle actuelle
 
 ### Inconvénients
-- 
-- 
-- 
+- Marque moins reconnue
+- Dimensions physique non mentionnées
+- Force de 900N risque d'être la force statique
 
 ### Évaluation pour le projet
-- **Compatible :** Oui / Partiellement / Non
-- **Commentaire :**  
+- **Commentaire :**  Ceci est un produit vendu sur Amazon, la marque semble peu reconnue. Il y a tout de même de bons reviews sur le produit.
