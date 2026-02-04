@@ -119,3 +119,28 @@ Version 1000 N -> [1000N](https://www.vevor.ca/linear-actuator-c_44437/vevor-12v
 
 ### Évaluation pour le projet
 - **Commentaire :**  Ceci est un produit vendu sur Amazon, la marque semble peu reconnue. Il y a tout de même de bons reviews sur le produit.
+
+## Actionneur #4 – [Firgelli P-series]
+
+<img width="1842" height="567" alt="Capture d’écran 2026-02-03 204154" src="https://github.com/user-attachments/assets/0e8fceef-e56e-4d52-9ad8-ef3dff92f36d" />
+
+
+**Lien produit :**  
+- [RoboShop - NON DISPONIBLE](https://ca.robotshop.com/fr/products/actionneur-lineaire-tige-classique-firgelli-4-pouces?qd=e8d3465d7c4ae40b1a76cc6eaaab4de0)
+
+- [Fournisseur](https://www.firgelliauto.ca/products/premium-linear-actuators?variant=15268681092)
+### Caractéristiques principales
+| Critère | Valeur |
+|-------|--------|
+| Tension |12V |
+| Force dynamique |890N |
+| Course |100mm |
+| Longueur rétractée |205mm |
+| Longueur maximale |305mm |
+| Vitesse |7,62mm/s |
+| Fins de course |oui |
+
+
+
+### Évaluation pour le projet
+- **Commentaire :**  Ceproduit sera restocké sur roboshop le 6 mars 2026
