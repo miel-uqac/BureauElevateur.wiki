@@ -17,39 +17,7 @@
 
 # Liste des actionneurs potentiels
 
-# Actionneur #1 - [Actuonix L16 Linear Actuator, 100mm, 150:1]
-
-**Lien produit :**  
-- [Actuonix 100mm](https://ca.robotshop.com/products/actuonix-l16-linear-actuator-100mm-1501-12v-w-limit-switches?qd=c9f0f65917f11fc1b8f87a81bdee90f1)
-- [Fiche technique](https://cdn.robotshop.com/media/f/fir/rb-fir-110/pdf/l16-datasheet.pdf?)
-
-### Caractéristiques principales
-| Critère | Valeur |
-|-------|--------|
-| Tension |12v |
-| Force dynamique |200N |
-| Force statique |250N |
-| Course |100mm |
-| Longueur rétractée |218mm |
-| Longueur maximale |318mm |
-| Vitesse |8mm/s |
-| Fins de course |oui |
-| Autres | |
-
-### Avantages
-- Contruction fine (assuré d'avoir la place nécessaire pour l'installé)
-- Fin de course intégré
-
-### Inconvénients
-- Les trous sont petits (non compatible avec l'arrangement actuel, modifications nécessaires)
-- Enjeu de force (est-ce assez puissant pour soulever la table?)
-  - Dans un mécanisme en ciseaux, la force requise à l’actionneur peut être significativement supérieure à la charge verticale, particulièrement près de la position basse. Un actionneur de 200 N risquerait de ne pas vaincre le seuil de démarrage (frottements + géométrie) et d’entrer en décrochage.
-
-### Évaluation pour le projet
-- **Compatible :** Oui / Partiellement / Non
-- **Commentaire :** Puisqu'il est un peu plus grand que la taille recommandé pour le projet(318 mm vs 305mm) des ajustement de fin de course risquent d'être nécessaires.
-
-# Actionneur #2 [Actuonix P16-P 64:1]
+# Actionneur #1 [Actuonix P16-P 64:1]
 
 <img width="1882" height="658" alt="Capture d’écran 2026-02-04 140051" src="https://github.com/user-attachments/assets/c3b42d9e-d183-4c7b-97ac-49883d18cd7f" />
 
@@ -78,6 +46,33 @@
 - Force dynamique de 90 N (20.25 lbs)
 
 - **Commentaire :** La version 256:1 serait privilégié mais il est indisponible sur roboshop
+
+# Actionneur #2 – [POLOLU 4"]
+<img width="1093" height="412" alt="Capture d’écran 2026-02-04 150406" src="https://github.com/user-attachments/assets/f3852330-6554-471e-8b91-e830e816483a" />
+
+**Lien produit :**  
+[URL du produit](https://www.digikey.ca/en/products/detail/pololu/2304/10450299)
+[Fiche technique](https://www.pololu.com/file/0J1803/GF23-Linear-Actuator-Data-Sheet.pdf)
+
+### Caractéristiques principales
+| Critère | Valeur |
+|-------|--------|
+| Tension |12v |
+| Force dynamique |500N |
+| Force statique |1500N |
+| Course |100mm |
+| Longueur rétractée |209mm |
+| Longueur maximale |309 |
+| Vitesse |14,5mm/s |
+| Fins de course |OUI |
+
+
+### Avantages
+- Puissance suffisante
+
+### Inconvénients
+- Dimensions peut-être limitantes
+- Dispendieux
 
 # Actionneur #3 – [Actionneur linéaire VEVOR 12 V, 100 mm]
 
@@ -118,7 +113,7 @@ Version 1000 N -> [1000N](https://www.vevor.ca/linear-actuator-c_44437/vevor-12v
 
 
 
-## Actionneur #3 – [Actionneur MAOPINER 100mm - Amazon]
+# Actionneur #4 – [Actionneur MAOPINER 100mm - Amazon]
 
 <img width="507" height="321" alt="Capture d’écran 2026-02-03 202032" src="https://github.com/user-attachments/assets/1d6033f8-cde7-419c-ace1-2aa8e0c90b07" />
 
@@ -149,7 +144,7 @@ Version 1000 N -> [1000N](https://www.vevor.ca/linear-actuator-c_44437/vevor-12v
 ### Évaluation pour le projet
 - **Commentaire :**  Ceci est un produit vendu sur Amazon, la marque semble peu reconnue. Il y a tout de même de bons reviews sur le produit.
 
-## Actionneur #4 – [Firgelli P-series]
+## Actionneur #5 – [Firgelli P-series]
 
 <img width="1842" height="567" alt="Capture d’écran 2026-02-03 204154" src="https://github.com/user-attachments/assets/0e8fceef-e56e-4d52-9ad8-ef3dff92f36d" />
 
@@ -173,7 +168,3 @@ Version 1000 N -> [1000N](https://www.vevor.ca/linear-actuator-c_44437/vevor-12v
 
 ### Évaluation pour le projet
 - **Commentaire :**  Ceproduit sera restocké sur roboshop le 6 mars 2026
-
-
-[Actuonix](https://ca.robotshop.com/products/actuonix-p16-p-linear-actuator-150mm-221-12v-w-potentiometer-feedback)
-[Actuonix](https://ca.robotshop.com/products/t16-micro-linear-actuator-100mm-2561-12v-potentiometer-feedback?qd=3b7d3d9774cbe8190f6dd44ae5bd6ab4)
