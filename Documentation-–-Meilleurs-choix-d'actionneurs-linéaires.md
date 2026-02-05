@@ -202,7 +202,7 @@ Version 1000 N -> [1000N](https://www.vevor.ca/linear-actuator-c_44437/vevor-12v
 ### Évaluation pour le projet
 - **Commentaire :**  Ceci est un produit vendu sur Amazon, la marque semble peu reconnue. Il y a tout de même de bons reviews sur le produit.
 
-## Actionneur #7 – [Firgelli P-series]
+# Actionneur #7 – [Firgelli P-series]
 
 <img width="1842" height="567" alt="Capture d’écran 2026-02-03 204154" src="https://github.com/user-attachments/assets/0e8fceef-e56e-4d52-9ad8-ef3dff92f36d" />
 
@@ -222,7 +222,26 @@ Version 1000 N -> [1000N](https://www.vevor.ca/linear-actuator-c_44437/vevor-12v
 | Vitesse |7,62mm/s |
 | Fins de course |oui |
 
-
-
-### Évaluation pour le projet
 - **Commentaire :**  Ceproduit sera restocké sur roboshop le 6 mars 2026
+
+# Fournisseur Abra Electronics
+
+## Actionneur MOT-ACT100B 12VDC 100mm
+ 
+<img width="1566" height="510" alt="Capture d’écran 2026-02-05 111627" src="https://github.com/user-attachments/assets/26ef9bc8-13e3-472e-aae9-26d948a26946" />
+
+**Lien produit :**
+- [Abra](https://abra-electronics.com/3d-printers-en/linear-movement/linear-actuators/mot-act100b-12vdc-100mm-stroke-7mm-s-aluminum-shaft-linear-actuator-900-n.html)
+
+### Caractéristiques principales
+| Critère | Valeur |
+|-------|--------|
+| Tension |12V |
+| Force dynamique |900N |
+| Course |100mm |
+| Longueur rétractée |En attente |
+| Longueur maximale |En attente |
+| Vitesse |7mm/s |
+| Fins de course |oui |
+
+- **Commentaire :**  En attente de la fiche technique détaillé du fournisseur
