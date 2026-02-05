@@ -15,9 +15,9 @@
 | Charge latérale max | Faible ou montage limitant les efforts | Les actionneurs ne sont pas conçus pour supporter des forces latérales |
 | Documentation | Fiche technique claire | Indispensable pour justifier les choix techniques |
 
-# Liste des actionneurs potentiels
+# Fournisseur : Roboshop
 
-# Actionneur #1 [Actuonix P16-P 64:1]
+## Actionneur #1 [Actuonix P16-P 64:1]
 
 <img width="1882" height="658" alt="Capture d’écran 2026-02-04 140051" src="https://github.com/user-attachments/assets/c3b42d9e-d183-4c7b-97ac-49883d18cd7f" />
 
@@ -47,7 +47,7 @@
 
 - **Commentaire :** La version 256:1 serait privilégié mais il est indisponible sur roboshop
 
-# Actionneur #2 [Actuonix L16-P 150:1]
+## Actionneur #2 [Actuonix L16-P 150:1]
 
 <img width="1916" height="756" alt="Capture d’écran 2026-02-05 085612" src="https://github.com/user-attachments/assets/0effb040-c360-4a69-b2e9-44b4420a77ca" />
 
@@ -76,7 +76,7 @@
 
 - **Commentaire :** 
 
-# Actionneur #3 [Actuonix P16 100mm 256:1]
+## Actionneur #3 [Actuonix P16 100mm 256:1]
 
 <img width="1900" height="711" alt="Capture d’écran 2026-02-05 092208" src="https://github.com/user-attachments/assets/8c465f39-dff6-4606-8312-7bbe57849efd" />
 
@@ -105,7 +105,31 @@
 
 - **Commentaire :**  Cet actionneur est un peu trop court mais avec certaines modifications des points d'encrage il pourrait fonctionner.
 
-# Actionneur #4 – [POLOLU 4"]
+## Actionneur #7 – [Firgelli P-series]
+
+<img width="1842" height="567" alt="Capture d’écran 2026-02-03 204154" src="https://github.com/user-attachments/assets/0e8fceef-e56e-4d52-9ad8-ef3dff92f36d" />
+
+
+**Lien produit :**  
+- [RoboShop - NON DISPONIBLE](https://ca.robotshop.com/fr/products/actionneur-lineaire-tige-classique-firgelli-4-pouces?qd=e8d3465d7c4ae40b1a76cc6eaaab4de0)
+
+- [Fournisseur](https://www.firgelliauto.ca/products/premium-linear-actuators?variant=15268681092)
+### Caractéristiques principales
+| Critère | Valeur |
+|-------|--------|
+| Tension |12V |
+| Force dynamique |890N |
+| Course |100mm |
+| Longueur rétractée |205mm |
+| Longueur maximale |305mm |
+| Vitesse |7,62mm/s |
+| Fins de course |oui |
+
+- **Commentaire :**  Ceproduit sera restocké sur roboshop le 6 mars 2026
+
+---
+
+## Actionneur #4 – [POLOLU 4"]
 <img width="1093" height="412" alt="Capture d’écran 2026-02-04 150406" src="https://github.com/user-attachments/assets/f3852330-6554-471e-8b91-e830e816483a" />
 
 **Lien produit :**  
@@ -132,7 +156,7 @@
 - Dimensions peut-être limitantes
 - Dispendieux
 
-# Actionneur #5 – [Actionneur linéaire VEVOR 12 V, 100 mm]
+## Actionneur #5 – [Actionneur linéaire VEVOR 12 V, 100 mm]
 
 
 <img width="470" height="1144" alt="Capture d’écran 2026-01-29 213405" src="https://github.com/user-attachments/assets/388e8633-ab31-45f6-8d7c-22e30156a81c" />
@@ -171,7 +195,7 @@ Version 1000 N -> [1000N](https://www.vevor.ca/linear-actuator-c_44437/vevor-12v
 
 
 
-# Actionneur #6 – [Actionneur MAOPINER 100mm - Amazon]
+## Actionneur #6 – [Actionneur MAOPINER 100mm - Amazon]
 
 <img width="507" height="321" alt="Capture d’écran 2026-02-03 202032" src="https://github.com/user-attachments/assets/1d6033f8-cde7-419c-ace1-2aa8e0c90b07" />
 
@@ -202,29 +226,10 @@ Version 1000 N -> [1000N](https://www.vevor.ca/linear-actuator-c_44437/vevor-12v
 ### Évaluation pour le projet
 - **Commentaire :**  Ceci est un produit vendu sur Amazon, la marque semble peu reconnue. Il y a tout de même de bons reviews sur le produit.
 
-# Actionneur #7 – [Firgelli P-series]
 
-<img width="1842" height="567" alt="Capture d’écran 2026-02-03 204154" src="https://github.com/user-attachments/assets/0e8fceef-e56e-4d52-9ad8-ef3dff92f36d" />
-
-
-**Lien produit :**  
-- [RoboShop - NON DISPONIBLE](https://ca.robotshop.com/fr/products/actionneur-lineaire-tige-classique-firgelli-4-pouces?qd=e8d3465d7c4ae40b1a76cc6eaaab4de0)
-
-- [Fournisseur](https://www.firgelliauto.ca/products/premium-linear-actuators?variant=15268681092)
-### Caractéristiques principales
-| Critère | Valeur |
-|-------|--------|
-| Tension |12V |
-| Force dynamique |890N |
-| Course |100mm |
-| Longueur rétractée |205mm |
-| Longueur maximale |305mm |
-| Vitesse |7,62mm/s |
-| Fins de course |oui |
-
-- **Commentaire :**  Ceproduit sera restocké sur roboshop le 6 mars 2026
-
-# Fournisseur Abra Electronics
+# Fournisseur : Abra Electronics
+**Les options d'actionneurs de type prototypage sont tous trop petits**
+(Actionneur 100mm non compatible)[https://abra-electronics.com/3d-printers-en/linear-movement/linear-actuators/fit0806.html]
 
 ## Actionneur MOT-ACT100B 12VDC 100mm
  
