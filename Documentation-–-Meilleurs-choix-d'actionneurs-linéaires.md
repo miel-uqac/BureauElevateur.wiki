@@ -76,7 +76,36 @@
 
 - **Commentaire :** 
 
-# Actionneur #3 – [POLOLU 4"]
+# Actionneur #3 [Actuonix P16 100mm 256:1]
+
+<img width="1900" height="711" alt="Capture d’écran 2026-02-05 092208" src="https://github.com/user-attachments/assets/8c465f39-dff6-4606-8312-7bbe57849efd" />
+
+
+**Lien produit :**  
+[Actuonix Actuonix P16 100mm 256:1](https://ca.robotshop.com/products/p16-linear-actuator-100mm-2561-12v-potentiometer-feedback?qd=c9827de00d684b0e656a4eea374519c8)
+
+### Caractéristiques principales
+| Critère | Valeur |
+|-------|--------|
+| Tension |6v |
+| Force dynamique |300N|
+| Force statique |500N|
+| Course |100mm |
+| Longueur rétractée |147mm |
+| Longueur maximale |247mm |
+| Vitesse |3 mm/s |
+| Fins de course |OUI |
+| Autres |Max side-load : 15N |
+
+### Avantages
+- Force de 300N
+
+### Inconvénients
+- Un peu trop court (ajustement des points d'ancrage nécessaire
+
+- **Commentaire :**  Cet actionneur est un peu trop court mais avec certaines modifications des points d'encrage il pourrait fonctionner.
+
+# Actionneur #4 – [POLOLU 4"]
 <img width="1093" height="412" alt="Capture d’écran 2026-02-04 150406" src="https://github.com/user-attachments/assets/f3852330-6554-471e-8b91-e830e816483a" />
 
 **Lien produit :**  
@@ -103,7 +132,7 @@
 - Dimensions peut-être limitantes
 - Dispendieux
 
-# Actionneur #4 – [Actionneur linéaire VEVOR 12 V, 100 mm]
+# Actionneur #5 – [Actionneur linéaire VEVOR 12 V, 100 mm]
 
 
 <img width="470" height="1144" alt="Capture d’écran 2026-01-29 213405" src="https://github.com/user-attachments/assets/388e8633-ab31-45f6-8d7c-22e30156a81c" />
@@ -142,7 +171,7 @@ Version 1000 N -> [1000N](https://www.vevor.ca/linear-actuator-c_44437/vevor-12v
 
 
 
-# Actionneur #5 – [Actionneur MAOPINER 100mm - Amazon]
+# Actionneur #6 – [Actionneur MAOPINER 100mm - Amazon]
 
 <img width="507" height="321" alt="Capture d’écran 2026-02-03 202032" src="https://github.com/user-attachments/assets/1d6033f8-cde7-419c-ace1-2aa8e0c90b07" />
 
@@ -173,7 +202,7 @@ Version 1000 N -> [1000N](https://www.vevor.ca/linear-actuator-c_44437/vevor-12v
 ### Évaluation pour le projet
 - **Commentaire :**  Ceci est un produit vendu sur Amazon, la marque semble peu reconnue. Il y a tout de même de bons reviews sur le produit.
 
-## Actionneur #6 – [Firgelli P-series]
+## Actionneur #7 – [Firgelli P-series]
 
 <img width="1842" height="567" alt="Capture d’écran 2026-02-03 204154" src="https://github.com/user-attachments/assets/0e8fceef-e56e-4d52-9ad8-ef3dff92f36d" />
 
