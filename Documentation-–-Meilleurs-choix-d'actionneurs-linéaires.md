@@ -47,7 +47,36 @@
 
 - **Commentaire :** La version 256:1 serait privilégié mais il est indisponible sur roboshop
 
-# Actionneur #2 – [POLOLU 4"]
+# Actionneur #2 [Actuonix L16-P 150:1]
+
+<img width="1916" height="756" alt="Capture d’écran 2026-02-05 085612" src="https://github.com/user-attachments/assets/0effb040-c360-4a69-b2e9-44b4420a77ca" />
+
+
+**Lien produit :**  
+[Actuonix L16 140mm 150:1](https://ca.robotshop.com/products/actuonix-l16-actuator-140mm-1501-6v-rc-control?qd=676c4c58e08edab0ea2f3dba256ab72b)
+
+### Caractéristiques principales
+| Critère | Valeur |
+|-------|--------|
+| Tension |6v |
+| Force dynamique |200N|
+| Force statique |102N|
+| Course |140mm |
+| Longueur rétractée |208mm |
+| Longueur maximale |348 |
+| Vitesse |4-7 mm/s |
+| Fins de course |OUI |
+| Autres |Max side-load : 20N (5 lbs) |
+
+### Avantages
+- Force de 200N
+
+### Inconvénients
+- 6v
+
+- **Commentaire :** 
+
+# Actionneur #3 – [POLOLU 4"]
 <img width="1093" height="412" alt="Capture d’écran 2026-02-04 150406" src="https://github.com/user-attachments/assets/f3852330-6554-471e-8b91-e830e816483a" />
 
 **Lien produit :**  
@@ -74,7 +103,7 @@
 - Dimensions peut-être limitantes
 - Dispendieux
 
-# Actionneur #3 – [Actionneur linéaire VEVOR 12 V, 100 mm]
+# Actionneur #4 – [Actionneur linéaire VEVOR 12 V, 100 mm]
 
 
 <img width="470" height="1144" alt="Capture d’écran 2026-01-29 213405" src="https://github.com/user-attachments/assets/388e8633-ab31-45f6-8d7c-22e30156a81c" />
@@ -113,7 +142,7 @@ Version 1000 N -> [1000N](https://www.vevor.ca/linear-actuator-c_44437/vevor-12v
 
 
 
-# Actionneur #4 – [Actionneur MAOPINER 100mm - Amazon]
+# Actionneur #5 – [Actionneur MAOPINER 100mm - Amazon]
 
 <img width="507" height="321" alt="Capture d’écran 2026-02-03 202032" src="https://github.com/user-attachments/assets/1d6033f8-cde7-419c-ace1-2aa8e0c90b07" />
 
@@ -144,7 +173,7 @@ Version 1000 N -> [1000N](https://www.vevor.ca/linear-actuator-c_44437/vevor-12v
 ### Évaluation pour le projet
 - **Commentaire :**  Ceci est un produit vendu sur Amazon, la marque semble peu reconnue. Il y a tout de même de bons reviews sur le produit.
 
-## Actionneur #5 – [Firgelli P-series]
+## Actionneur #6 – [Firgelli P-series]
 
 <img width="1842" height="567" alt="Capture d’écran 2026-02-03 204154" src="https://github.com/user-attachments/assets/0e8fceef-e56e-4d52-9ad8-ef3dff92f36d" />
 
