@@ -89,3 +89,7 @@ réduisent les contraintes structurelles.
 Une documentation complète est essentielle pour comprendre les limites du
 composant, assurer une intégration sécuritaire et justifier les choix techniques
 dans un contexte académique.
+
+## 11. Charge latéral maximale (Side-Load)
+
+**Pourquoi :** Permet de s'assurer que l'actionneur ne sera pas endommagé en raison de la charge appliqué perpendiculairement à son axe de course.
