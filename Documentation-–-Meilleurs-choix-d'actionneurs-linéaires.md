@@ -239,6 +239,8 @@ Version 1000 N -> [1000N](https://www.vevor.ca/linear-actuator-c_44437/vevor-12v
 **Lien produit :**
 - [Abra](https://abra-electronics.com/3d-printers-en/linear-movement/linear-actuators/mot-act100b-12vdc-100mm-stroke-7mm-s-aluminum-shaft-linear-actuator-900-n.html)
 
+- [Version 500N](https://abra-electronics.com/3d-printers-en/linear-movement/linear-actuators/mot-act100-12vdc-100mm-stroke-500n-20mm-s-aluminum-shaft-linear-actuator.html#:~:text=Description-,12VDC%20100mm%20Stroke%20500N%2020MM/s%20Aluminum%20Shaft%20Linear%20Actuator,allows%20you%20to%20change%20directions.&text=Weight:%20approx.,2%20lbs.)
+
 ### Caractéristiques principales
 | Critère | Valeur |
 |-------|--------|
