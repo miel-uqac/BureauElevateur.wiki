@@ -32,3 +32,7 @@ Le breadboard ne sera pas utilisé pour le projet mais comprendre son fonctionne
 ## Voici le diagrame de connexion des différente partie du breadboard
 
 <img width="511" height="337" alt="Capture d’écran 2026-02-09 153232" src="https://github.com/user-attachments/assets/627984b3-992b-4563-85d3-b799c14e8244" />
+
+## Observations
+Suite à une tentative d'exercice avec le breadboard comprenant l'utlisation des boutons, je vois qu'il est nécessaire d'avoir des cables femelle-femelle pour accomplir l'exercice.
+![2ee487cf-c029-474c-a801-526ae7ab2309](https://github.com/user-attachments/assets/7bdabdf8-17f6-4b2d-95c6-1ee3c0a14ba2)
