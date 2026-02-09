@@ -105,7 +105,7 @@
 
 - **Commentaire :**  Cet actionneur est un peu trop court mais avec certaines modifications des points d'encrage il pourrait fonctionner.
 
-## Actionneur #7 – [Firgelli P-series]
+## Actionneur #4 – [Firgelli P-series]
 
 <img width="1842" height="567" alt="Capture d’écran 2026-02-03 204154" src="https://github.com/user-attachments/assets/0e8fceef-e56e-4d52-9ad8-ef3dff92f36d" />
 
@@ -128,8 +128,8 @@
 - **Commentaire :**  Ceproduit sera restocké sur roboshop le 6 mars 2026
 
 ---
-
-## Actionneur #4 – [POLOLU 4"]
+# Fournisseur - DigiKey
+## Actionneur #5 – [POLOLU 4"]
 <img width="1093" height="412" alt="Capture d’écran 2026-02-04 150406" src="https://github.com/user-attachments/assets/f3852330-6554-471e-8b91-e830e816483a" />
 
 **Lien produit :**  
@@ -156,7 +156,8 @@
 - Dimensions peut-être limitantes
 - Dispendieux
 
-## Actionneur #5 – [Actionneur linéaire VEVOR 12 V, 100 mm]
+# Fournisseur - Vevor
+## Actionneur #6 – [Actionneur linéaire VEVOR 12 V, 100 mm]
 
 
 <img width="470" height="1144" alt="Capture d’écran 2026-01-29 213405" src="https://github.com/user-attachments/assets/388e8633-ab31-45f6-8d7c-22e30156a81c" />
@@ -194,8 +195,8 @@ Version 1000 N -> [1000N](https://www.vevor.ca/linear-actuator-c_44437/vevor-12v
 **Ces actionneurs sont publicisé exactement pour le type d''utilisation retrouvé dans le projet** 
 
 
-
-## Actionneur #6 – [Actionneur MAOPINER 100mm - Amazon]
+# Fournisseur Amazon
+## Actionneur #7 – [Actionneur MAOPINER 100mm]
 
 <img width="507" height="321" alt="Capture d’écran 2026-02-03 202032" src="https://github.com/user-attachments/assets/1d6033f8-cde7-419c-ace1-2aa8e0c90b07" />
 
@@ -231,7 +232,7 @@ Version 1000 N -> [1000N](https://www.vevor.ca/linear-actuator-c_44437/vevor-12v
 **Les options d'actionneurs de type prototypage sont tous trop petits**
 (Actionneur 100mm non compatible)[https://abra-electronics.com/3d-printers-en/linear-movement/linear-actuators/fit0806.html]
 
-## Actionneur MOT-ACT100B 12VDC 100mm
+## Actionneur #8 MOT-ACT100B 12VDC 100mm
  
 <img width="1566" height="510" alt="Capture d’écran 2026-02-05 111627" src="https://github.com/user-attachments/assets/26ef9bc8-13e3-472e-aae9-26d948a26946" />
 
