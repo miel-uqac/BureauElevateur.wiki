@@ -1,0 +1,28 @@
+# Objectif de la page
+Cette page vise à documenter l’exploration progressive du microcontrôleur utilisé dans le projet
+(installation, programmation, tests matériels et apprentissages).
+Elle servira de référence tout au long du projet.
+
+
+## Nom du microcontrôleur
+- Modèle : Raspberry Pi Pico W 2022
+## Environnement de déploiement
+- Thonny IDE
+
+## Étape 1 – Tutoriel installation de l’environnement (Thonny + MicroPython)
+
+
+**Lien Youtube : **
+[tutoriel](https://www.youtube.com/watch?v=JmL2aGEfzuw)
+
+## Résultat du tutoriel
+- Installation de Thonny IDE
+- Déploiement de MicroPython sur la carte
+- Test de fonctionnement avec un clignotement de LED (LED onboard)
+
+## Observations
+- La carte est reconnue automatiquement par Thonny
+- Le code est exécuté directement sur le microcontrôleur
+
+## Le code utilisé pout clignotement de la LED
+<img width="651" height="375" alt="Capture d’écran 2026-02-09 142757" src="https://github.com/user-attachments/assets/003b29ce-0c5d-46a1-b06a-8f481902f18d" />
