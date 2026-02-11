@@ -13,3 +13,5 @@ Regarder la fiche technique de l'actionneur :
 - Courant max (stall current)
 
 Toujours choisir un module capable de 1.5x à 2x le courant max
+
+[Tutoriel BTS7960](https://www.youtube.com/watch?v=c7JtfogOsTQ&t=10s)
