@@ -15,3 +15,5 @@ Regarder la fiche technique de l'actionneur :
 Toujours choisir un module capable de 1.5x à 2x le courant max
 
 [Tutoriel BTS7960](https://www.youtube.com/watch?v=c7JtfogOsTQ&t=10s)
+
+[BTS-7960](https://abra-electronics.com/electromechanical/motors/motor-controllers/mot-bts7960b-43a-h-bridge-bts7960b-pwm-via-microcontroller-logic.html)
