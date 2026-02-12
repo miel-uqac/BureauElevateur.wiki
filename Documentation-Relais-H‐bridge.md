@@ -1,6 +1,31 @@
 # Objectif de la page
 Cette page à pour but de documenter les aspects importants pour le choix du H-bridge ou relais moteur qui sera utiliser comme lien entre le microcontrôleur et l'actionneur linéaire pour permettre d'inverser la polarité et de fournir la puissance nécessaire pour le bon fonctionnement de l'actionneur.
 
+
+# Caractéristiques d'un H-Bridge
+- GND (Ground) : La référence 0V du circuit.
+  - Le GND du H-bridge doit être connecté au GND du Raspberry Pi Pico
+- Direction : Il permet d'inverser le sens de rotation d'un moteur DC.
+- Vitesse : La vitesse peut être contrôlée en utilisant la modulation de largeur d'impulsion (PWM).
+
+# Fonctionnement d'un H-Bridge
+
+[Source](https://www.modularcircuits.com/blog/articles/h-bridge-secrets/h-bridges-the-basics/)
+
+Le mode de fonctionnement de base d’un pont en H est assez simple : si Q1 et Q4 sont activés, la borne gauche du moteur sera connectée à l’alimentation, tandis que la borne droite sera connectée au "ground". Le courant commence alors à circuler à travers le moteur, ce qui l’alimente dans (disons) le sens avant et l’arbre du moteur commence à tourner.
+
+<img width="886" height="373" alt="Capture d’écran 2026-02-12 092803" src="https://github.com/user-attachments/assets/0708c837-2a26-4f04-afc7-9eb38e8b8d46" />
+
+Si Q2 et Q3 sont activés, l’inverse se produit : le moteur est alimenté dans le sens opposé et l’arbre commence à tourner en marche arrière.
+
+<img width="1067" height="376" alt="Capture d’écran 2026-02-12 092823" src="https://github.com/user-attachments/assets/e46bde25-a204-440a-b3bb-9f0d477e0774" />
+
+Dans un pont en H, il ne faut jamais activer simultanément Q1 et Q2 (ou Q3 et Q4).
+Si on le fait, on crée un chemin à très faible résistance entre l’alimentation et le ground (GND), ce qui revient à court-circuiter la source d’alimentation.
+
+Cette condition s’appelle le « shoot-through » et constitue presque une manière garantie de détruire rapidement le pont en H ou un autre composant du circuit.
+<img width="992" height="367" alt="Capture d’écran 2026-02-12 093628" src="https://github.com/user-attachments/assets/a2e7d2bd-cc24-4664-a1b4-454b64ba6d09" />
+
 # Critères de sélection
 ## Tension moteur
  - Le H-Bridge doit supporter au minimum la tension nominale de l’actionneur (ex : 12V).
@@ -44,7 +69,7 @@ Suggestions de contrôle moteur :
 
 ### 3. Chaque driver moteur à une certaine capacité de puissance (calculé en ampère)
 - Par exemple, un actionneur linéaire peut tirer 1 ampère sans charge et 12 ampères lorsque chargé.
-  - Le driver moteur doit donc pouvoir supporter 12 ampères
+  - Le driver moteur doit donc pouvoir supporter 12 ampères dans cette situation.
 
 [[Documentation – Meilleurs choix d'actionneurs linéaires]]
 
