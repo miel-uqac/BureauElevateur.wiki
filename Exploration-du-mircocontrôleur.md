@@ -4,8 +4,13 @@ Cette page vise à documenter l’exploration progressive du microcontrôleur ut
 Elle servira de référence tout au long du projet.
 
 
-## Nom du microcontrôleur
+# Caractéristiques du microcontrôleur
 - Modèle : Raspberry Pi Pico W 2022
+- Microcontrôleur: RP2040 (Dual-core ARM Cortex M0+ @ 133MHz)
+- Alimentation : Micro USB B (5V)
+- Voltage d'opération :  Operating voltage 3.3V 
+- Bluetooth : 2.4 GHz 802.11n Wi-Fi, Bluetooth 5.2
+
 ## Environnement de déploiement
 - Thonny IDE
 
