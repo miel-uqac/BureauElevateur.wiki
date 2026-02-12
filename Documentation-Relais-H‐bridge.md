@@ -86,7 +86,10 @@ Le choix du H-Bridge va dépendre de l'actionneur linéaire choisi. Voici tout d
 
 ## BTS7980B
 **Lien produit :**
+
 [H-Bridge BTS7960b](https://abra-electronics.com/electromechanical/motors/motor-controllers/mot-bts7960b-43a-h-bridge-bts7960b-pwm-via-microcontroller-logic.html?sl=fr) 
+
+[L298N](https://abra-electronics.com/electromechanical/motors/motor-controllers/7a-dual-channel-dc-motor-driver-pwm-module-160w-12v-24v-h-bridge-l298n.html)
 
 ### Caractéristiques
 - 43 ampères
