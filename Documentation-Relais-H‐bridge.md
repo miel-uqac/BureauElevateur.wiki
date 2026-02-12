@@ -1,18 +1,27 @@
 # Objectif de la page
 Cette page à pour but de documenter les aspects importants pour le choix du H-bridge ou relais moteur qui sera utiliser comme lien entre le microcontrôleur et l'actionneur linéaire pour permettre d'inverser la polarité et de fournir la puissance nécessaire pour le bon fonctionnement de l'actionneur.
 
-## Pourquoi on ne peut pas brancher l'actionneur directement au microcontrôleur PICO?
-
 # Critères de sélection
 ## Tension moteur
- - Il est important de vérifier la tension moteur de l'actionneur (6v, 12v, 24v). Le H-bridge doit pouvoir supporter cette tension.
+ - Le H-Bridge doit supporter au minimum la tension nominale de l’actionneur (ex : 12V).
 
-## Courant nominal
+## Courant maximal
 Regarder la fiche technique de l'actionneur :
 - Courant nominal
 - Courant max (stall current)
 
 Toujours choisir un module capable de 1.5x à 2x le courant max
+
+
+## Compatibilité logique
+Le microcontrôleur utilisé dans ce projet (Raspberry Pi Pico W) fonctionne en 3.3V.
+Le H-Bridge doit accepter un signal logique 3.3V.
+
+## Fonctionnalités nécessaires
+- Inversion de direction → H-Bridge obligatoire
+- Contrôle de vitesse (PWM) → H-Bridge compatible PWM
+  - Si l'actionneur est "DC", il supporte PMW
+
 
 
 [BTS-7960](https://abra-electronics.com/electromechanical/motors/motor-controllers/mot-bts7960b-43a-h-bridge-bts7960b-pwm-via-microcontroller-logic.html)
@@ -44,4 +53,19 @@ Suggestions de contrôle moteur :
 
 **_Le schéma considère l'utilisation d'un microcontôleur Arduino et d'un actionneur à 5 fils_**
 <img width="946" height="722" alt="Capture d’écran 2026-02-11 194642" src="https://github.com/user-attachments/assets/2c6e6fa3-ded4-4559-b0dd-32096b103246" />
+
+---
+
+# Choix du H-Bridge
+Le choix du H-Bridge va dépendre de l'actionneur linéaire choisi. Voici tout de même ceux disponibles en ligne.
+
+## BTS7980B
+**Lien produit :**
+[H-Bridge BTS7960b](https://abra-electronics.com/electromechanical/motors/motor-controllers/mot-bts7960b-43a-h-bridge-bts7960b-pwm-via-microcontroller-logic.html?sl=fr) 
+
+### Caractéristiques
+- 43 ampères
+- Tension d'entrée pour moteur: 5.5V à 27V
+
+
 
