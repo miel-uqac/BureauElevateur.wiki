@@ -37,5 +37,11 @@ Suggestions de contrôle moteur :
 - Par exemple, un actionneur linéaire peut tirer 1 ampère sans charge et 12 ampères lorsque chargé.
   - Le driver moteur doit donc pouvoir supporter 12 ampères
 
+[Voir la page sur les actionneurs linéaires pour les spécification d'ampères](Documentation – Meilleurs choix d'actionneurs linéaires)
+
+
 ### 4. Voici le schéma électrique en utilisant le H-Bridge BTS7960 (pourrait être utile)
-<img width="1167" height="537" alt="Capture d’écran 2026-02-11 193103" src="https://github.com/user-attachments/assets/9f55a3aa-1673-45c4-88a3-04a2b8887556" />
+
+**_Le schéma considère l'utilisation d'un microcontôleur Arduino et d'un actionneur à 5 fils_**
+<img width="946" height="722" alt="Capture d’écran 2026-02-11 194642" src="https://github.com/user-attachments/assets/2c6e6fa3-ded4-4559-b0dd-32096b103246" />
+
