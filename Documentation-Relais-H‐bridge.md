@@ -14,6 +14,28 @@ Regarder la fiche technique de l'actionneur :
 
 Toujours choisir un module capable de 1.5x à 2x le courant max
 
-[Tutoriel BTS7960](https://www.youtube.com/watch?v=c7JtfogOsTQ&t=10s)
 
 [BTS-7960](https://abra-electronics.com/electromechanical/motors/motor-controllers/mot-bts7960b-43a-h-bridge-bts7960b-pwm-via-microcontroller-logic.html)
+
+# Tutoriel Youtube Utilisation d'un relais avec actionneur linéaire
+**Lien vidéo : **
+[Tutoriel BTS7960](https://www.youtube.com/watch?v=c7JtfogOsTQ&t=10s)
+
+## Apprentissages Retenus
+### 1. Les actionneurs linéaires de 5 fils en utilisent 3 pour le potentiomètre qui permet de savoir la longueure de course en direct.
+<img width="1167" height="537" alt="Capture d’écran 2026-02-11 193103" src="https://github.com/user-attachments/assets/84e38da4-748c-4aa3-bfe1-f7eb9a86aaae" />
+
+### 2. Contrôle moteur nécessaire pour le fonctionnement de l'actionneur
+
+Suggestions de contrôle moteur : 
+- L9110
+- DRV8871
+- L298N
+- BTS7980 (Recommandé par ChatGPT pour le projet)
+
+### 3. Chaque driver moteur à une certaine capacité de puissance (calculé en ampère)
+- Par exemple, un actionneur linéaire peut tirer 1 ampère sans charge et 12 ampères lorsque chargé.
+  - Le driver moteur doit donc pouvoir supporter 12 ampères
+
+### 4. Voici le schéma électrique en utilisant le H-Bridge BTS7960 (pourrait être utile)
+<img width="1167" height="537" alt="Capture d’écran 2026-02-11 193103" src="https://github.com/user-attachments/assets/9f55a3aa-1673-45c4-88a3-04a2b8887556" />
