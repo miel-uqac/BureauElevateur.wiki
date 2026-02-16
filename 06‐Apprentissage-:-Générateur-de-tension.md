@@ -76,3 +76,6 @@ Le but de ce test est d'inverser les polarités pour tester la fonctionnalité d
 ### On inverse la connection des pinces à l'actionneur pour rétracter : Pince fil noir -> fil blanc, Pince fil rouge -> Fil noir
 <img width="746" height="427" alt="Capture d’écran 2026-02-16 144230" src="https://github.com/user-attachments/assets/6feb5cee-51f6-4e02-9514-ff296050028d" />
 
+## Résultat du test
+L'actionneur à été totalement rétracté. Le test est réussi.
+
