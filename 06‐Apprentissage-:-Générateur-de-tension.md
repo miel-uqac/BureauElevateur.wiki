@@ -1,4 +1,4 @@
-# Objetcif de la page
+# Objectif de la page
 L'objectif de cette page est d'apprendre à utiliser le générateur de tension (DC power supply) pour tester l'actionneur linéaire MOT-ACT-S-150.
 
 # Étape 1 : Suivre le guide rapide fournit
