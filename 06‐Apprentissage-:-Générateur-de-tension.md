@@ -14,6 +14,7 @@ L'objectif de cette page est d'apprendre à utiliser le générateur de tension 
 
 ## l'interface utilisateur
 L'interface utilisateur est la partie importante pour comprendre le fonctionnement et entrer les bon paramètres pour tester l'actionneur.
+
 <img width="777" height="557" alt="Capture d’écran 2026-02-16 133247" src="https://github.com/user-attachments/assets/fab19d5f-109e-4287-8fa6-12ac90dd5d82" />
 
 | No. | Explication |
