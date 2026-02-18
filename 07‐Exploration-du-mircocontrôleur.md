@@ -38,4 +38,9 @@ Le breadboard ne sera pas utilisé pour le projet mais comprendre son fonctionne
 
 <img width="511" height="337" alt="Capture d’écran 2026-02-09 153232" src="https://github.com/user-attachments/assets/627984b3-992b-4563-85d3-b799c14e8244" />
 
-## Test de la fonctionnalité des LED
+## Détails tu breadboard
+- Push buttons : Not pressed = Logic 0 , Pressed = Logic 1 (INPUT)
+- Led : LED On = 1, LED Off = 0 (OUTPUT)
+- Buzzer : Buzzer On = 1, Buzzer Off = 0 (OUTPUT)
+
+**Source :** [Guide breadboard SB components](https://shop.sb-components.co.uk/blogs/posts/complete-guide-to-use-raspberry-pi-pico-breadboard-kit?srsltid=AfmBOooxbQjv1SurTI7wWYVB2mJ5I3BupdwOOTXgPgyvlkK9YBHGRVut)
