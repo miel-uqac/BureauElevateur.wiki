@@ -3,6 +3,10 @@ Cette page vise à documenter l’exploration progressive du microcontrôleur ut
 (installation, programmation, tests matériels et apprentissages).
 Elle servira de référence tout au long du projet.
 
+# Pages associés : 
+- [[07‐ MicroPython – Termes importants pour la programmation du microcontrôleur]]
+- [[07 ‐ Exercices microcontrôleur Breadboard Github]]  
+
 
 # Caractéristiques du microcontrôleur
 - Modèle : Raspberry Pi Pico W 2022
