@@ -21,6 +21,3 @@ Lien : [H-Bridge](https://abra-electronics.com/electromechanical/motors/motor-co
 
 [Alimentation + Adapteur](https://www.amazon.ca/110-240V-Converter-Transformer-Compatible-5-5x2-1mm/dp/B0CPLQH2YP/ref=sr_1_9?)
 
-### Adaptateur jack vers bornier à vis
-
-[Adapteur](https://abra-electronics.com/interconnects/connectors/power-plugs-jacks/368-female-dc-power-adapter-21mm-jack-to-screw-terminal-block-368-ada.html)
