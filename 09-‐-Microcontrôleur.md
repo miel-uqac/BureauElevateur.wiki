@@ -78,3 +78,42 @@ Fonctionnement :
 - La LED va incrémenter de 0 à 65025 par bonds de 500.
 - led.duty_u16(i) -> (pico utilise 16 bits)
 
+# Utiliser un bouton pour augmenter la luminosité
+```python
+from machine import Pin, PWM
+import time
+
+button_up = Pin(14, Pin.IN, Pin.PULL_DOWN)
+button_down = Pin(13, Pin.IN, Pin.PULL_DOWN)
+
+led = PWM(Pin(15))
+led.freq(1000)
+
+brightness = 0
+step = 3000
+
+while True:
+    # bouton pour augmenter
+    if not button_up.value():
+        brightness += step
+        if brightness > 65535:
+            brightness = 65535
+        led.duty_u16(brightness)
+        print("Luminosité :", brightness)
+        time.sleep(0.2)   # anti-rebond simple + évite d'aller trop vite
+
+    # bouton pour diminuer
+    if not button_down.value():
+        brightness -= step
+        if brightness < 0:
+            brightness = 0
+        led.duty_u16(brightness)
+        print("Luminosité :", brightness)
+        time.sleep(0.2)
+
+    time.sleep(0.01)
+```
+## Le code fonctionne mais je rencontre un problème où le button_up sert en fait à réduire la luminosité et le button_down à l'augmenter.
+
+##
+
