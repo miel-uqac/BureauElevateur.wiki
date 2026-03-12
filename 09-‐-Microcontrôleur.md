@@ -114,6 +114,9 @@ while True:
     time.sleep(0.01)
 ```
 ## Le code fonctionne mais je rencontre un problème où le button_up sert en fait à réduire la luminosité et le button_down à l'augmenter.
+### Solution
+- J'ai retiré le "not" de la ligne -> if not button_up.value().
+- On voit maintenant que le button_up augmente la luminosité et que le texte est seulement affiché en appuyant sur le bouton.
+<img width="582" height="341" alt="image" src="https://github.com/user-attachments/assets/b168f950-7643-4ee7-8abd-52dcc7934805" />
 
-##
 
