@@ -119,4 +119,9 @@ while True:
 - On voit maintenant que le button_up augmente la luminosité et que le texte est seulement affiché en appuyant sur le bouton.
 <img width="582" height="341" alt="image" src="https://github.com/user-attachments/assets/b168f950-7643-4ee7-8abd-52dcc7934805" />
 
+# Semaine 10
+## Lundi
+- Travail de la maison à cause des conditions météo
+- Continuer à apprendre le microcontrôlleur
+
 
