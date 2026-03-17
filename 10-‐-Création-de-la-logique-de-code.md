@@ -55,7 +55,7 @@ while True:
         motor_down.value(0)
     time.sleep(0.01)
 ```
-# Comportement attendu
+## Comportement attendu
 
 | Situation | Résultat |
 |---|---|
@@ -64,7 +64,7 @@ while True:
 | Aucun bouton pressé | Le moteur s’arrête |
 | Deux boutons pressés | Le moteur s’arrête |
 
-## Simulation de ce code avec les LED du breadboard
+# Simulation de ce code avec les LED du breadboard
 J'utilise le code de la semaine dernière et ajoute les variables up_pressed et down_pressed pour empêcher la LED d'augmenter ou diminuer d'intensité quand les deux boutons sont appuyés
 
 ## Logique de sécurité
@@ -121,7 +121,7 @@ while True:
 - LED conserve son intensité actuel quand les deux boutons sont appuyés
 ![20260316_102458](https://github.com/user-attachments/assets/6abb6bc8-173b-4203-bf05-f3069d1df1d8)
 
-## Version structurée du code
+# Version structurée du code
 
 Afin de rendre le programme plus clair et plus facile à modifier, les actions principales ont été séparées dans des fonctions.
 
@@ -253,6 +253,15 @@ while True:
 
     time.sleep(0.01)
 ```
+
+## Comportement attendu
+
+| Bouton UP | Bouton DOWN | Action |
+|---|---|---|
+| 0 | 0 | arrêt |
+| 1 | 0 | montée |
+| 0 | 1 | descente |
+| 1 | 1 | arrêt de sécurité |
 
 
 
