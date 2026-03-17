@@ -263,5 +263,104 @@ while True:
 | 0 | 1 | descente |
 | 1 | 1 | arrêt de sécurité |
 
+# Ajout de limit switches
+
+Règles :
+- si le limit switch du haut est activé, le mouvement de montée est bloqué
+- si le limit switch du bas est activé, le mouvement de descente est bloqué
+
+## Pin mapping
+
+| Function | Pico Pin |
+|---|---|
+| Button UP | GP14 |
+| Button DOWN | GP13 |
+| Motor UP | GP15 |
+| Motor DOWN | GP16 |
+| Limit switch top | GP17 |
+| Limit switch bottom | GP18 |
+
+## Logique de sécurité
+
+| Condition | Action |
+|---|---|
+| Button UP + limit top inactif | monter |
+| Button UP + limit top actif | arrêt |
+| Button DOWN + limit bottom inactif | descendre |
+| Button DOWN + limit bottom actif | arrêt |
+| Deux boutons pressés | arrêt |
+| Aucun bouton pressé | arrêt |
+
+## Ajout de variable d'état "state"
+Permet d'afficher un message que lorsque l'état change et donc éviter les actions répétés
+
+## Code
+```python
+from machine import Pin
+import time
+
+button_up = Pin(14, Pin.IN, Pin.PULL_UP)
+button_down = Pin(13, Pin.IN, Pin.PULL_UP)
+
+limit_top = Pin(17, Pin.IN, Pin.PULL_UP)
+limit_bottom = Pin(18, Pin.IN, Pin.PULL_UP)
+
+motor_up = Pin(15, Pin.OUT)
+motor_down = Pin(16, Pin.OUT)
+
+state = "STOP"
+
+
+def move_up():
+    motor_up.value(1)
+    motor_down.value(0)
+
+
+def move_down():
+    motor_up.value(0)
+    motor_down.value(1)
+
+
+def stop_motor():
+    motor_up.value(0)
+    motor_down.value(0)
+
+
+while True:
+    up_pressed = button_up.value()
+    down_pressed = button_down.value()
+    top_limit_active = limit_top.value()
+    bottom_limit_active = limit_bottom.value()
+
+    if up_pressed and down_pressed:
+        new_state = "STOP"
+
+    elif up_pressed and not top_limit_active:
+        new_state = "UP"
+
+    elif down_pressed and not bottom_limit_active:
+        new_state = "DOWN"
+
+    else:
+        new_state = "STOP"
+
+    if new_state != state:
+        state = new_state
+
+        if state == "UP":
+            move_up()
+            print("Moteur : montée")
+
+        elif state == "DOWN":
+            move_down()
+            print("Moteur : descente")
+
+        else:
+            stop_motor()
+            print("Moteur : arrêt")
+
+    time.sleep(0.01)
+```
+
 
 
