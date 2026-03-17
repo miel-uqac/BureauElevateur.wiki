@@ -67,6 +67,15 @@ while True:
 ## Simulation de ce code avec les LED du breadboard
 J'utilise le code de la semaine dernière et ajoute les variables up_pressed et down_pressed pour empêcher la LED d'augmenter ou diminuer d'intensité quand les deux boutons sont appuyés
 
+## Logique de sécurité
+
+Avant d'exécuter une action, le programme vérifie l'état des deux boutons.
+
+Règles :
+- si les deux boutons sont activés en même temps, aucune action n'est exécutée
+- si un seul bouton est activé, l'action correspondante est exécutée
+- cela permet d'éviter les commandes contradictoires
+
 ```python
 from machine import Pin, PWM
 import time
@@ -111,6 +120,139 @@ while True:
 - LED diminue en appuyant sur button_down
 - LED conserve son intensité actuel quand les deux boutons sont appuyés
 ![20260316_102458](https://github.com/user-attachments/assets/6abb6bc8-173b-4203-bf05-f3069d1df1d8)
+
+## Version structurée du code
+
+Afin de rendre le programme plus clair et plus facile à modifier, les actions principales ont été séparées dans des fonctions.
+
+Fonctions utilisées :
+- `increase_brightness()` : augmente la luminosité de la LED
+- `decrease_brightness()` : diminue la luminosité de la LED
+- `no_action()` : n’exécute aucune action lorsque les deux boutons sont activés en même temps
+
+Cette structure sera utile plus tard pour remplacer les fonctions de test par de vraies commandes de moteur :
+- `increase_brightness()` pourra devenir `move_up()`
+- `decrease_brightness()` pourra devenir `move_down()`
+- `no_action()` pourra devenir `stop_motor()`
+
+```python
+from machine import Pin, PWM
+import time
+
+button_up = Pin(14, Pin.IN, Pin.PULL_UP) # On attribue la Pin 14
+button_down = Pin(13, Pin.IN, Pin.PULL_UP) # On attribue la Pin 13 au bouton down 
+
+led = PWM(Pin(16))
+led.freq(1000)
+
+brightness = 0
+max_brightness = 65535
+min_brightness = 0
+step = 3000
+
+def increase_brightness():
+    global brightness
+    brightness += step
+    
+    if brightness > max_brightness:
+        brightness = max_brightness
+    
+    led.duty_u16(brightness)
+    print("Luminosité augmentée :", brightness)
+    
+def decrease_brightness():
+    global brightness
+    brightness -= step
+
+    if brightness < min_brightness:
+        brightness = min_brightness
+
+    led.duty_u16(brightness)
+    print("Luminosité diminuée :", brightness)
+    
+def no_action():
+    time.sleep(0.5)
+    pass
+    
+
+while True:
+    up_pressed = button_up.value()
+    down_pressed = button_down.value()
+    
+    if up_pressed and down_pressed:
+        no_action()
+        
+    
+    elif up_pressed:
+        increase_brightness()
+        time.sleep(0.2)
+
+    elif down_pressed:
+        decrease_brightness()
+        time.sleep(0.2)
+
+    time.sleep(0.01)
+```
+# Version moteur
+
+Après une première simulation avec la luminosité d’une LED, le code a été restructuré pour représenter plus clairement le comportement réel du système.
+
+Les fonctions principales sont maintenant :
+- `move_up()` : active le mouvement de montée
+- `move_down()` : active le mouvement de descente
+- `stop_motor()` : arrête le moteur
+
+Cette structure est plus proche de l’architecture finale du projet, elle permettra plus tard de remplacer facilement les sorties simulées par les vraies connexions au H-bridge et à l’actionneur linéaire.
+
+```python
+from machine import Pin
+import time
+
+# Boutons
+button_up = Pin(14, Pin.IN, Pin.PULL_UP)
+button_down = Pin(13, Pin.IN, Pin.PULL_UP)
+
+# Sorties simulant le moteur
+motor_up = Pin(15, Pin.OUT)
+motor_down = Pin(16, Pin.OUT)
+
+
+def move_up():
+    motor_up.value(1)
+    motor_down.value(0)
+    print("Moteur : montée")
+
+
+def move_down():
+    motor_up.value(0)
+    motor_down.value(1)
+    print("Moteur : descente")
+
+
+def stop_motor():
+    motor_up.value(0)
+    motor_down.value(0)
+    print("Moteur : arrêt")
+
+
+while True:
+    up_pressed = button_up.value()
+    down_pressed = button_down.value()
+
+    if up_pressed and down_pressed:
+        stop_motor()
+
+    elif up_pressed:
+        move_up()
+
+    elif down_pressed:
+        move_down()
+
+    else:
+        stop_motor()
+
+    time.sleep(0.01)
+```
 
 
 
