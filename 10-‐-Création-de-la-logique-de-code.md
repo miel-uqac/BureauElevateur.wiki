@@ -291,6 +291,17 @@ Règles :
 | Deux boutons pressés | arrêt |
 | Aucun bouton pressé | arrêt |
 
+## Table de décision
+
+| Button UP | Button DOWN | Limit top | Limit bottom | Action |
+|---|---|---|---|---|
+| 1 | 0 | 0 | X | montée |
+| 1 | 0 | 1 | X | arrêt |
+| 0 | 1 | X | 0 | descente |
+| 0 | 1 | X | 1 | arrêt |
+| 1 | 1 | X | X | arrêt |
+| 0 | 0 | X | X | arrêt |
+
 ## Ajout de variable d'état "state"
 Permet d'afficher un message que lorsque l'état change et donc éviter les actions répétés
 
