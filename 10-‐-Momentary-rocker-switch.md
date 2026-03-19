@@ -14,4 +14,4 @@ Fonctionnement :
 # Turoriel d'utilisation
 Lien vidéo ->[Utilisation avec un actionneur linéaire](https://youtu.be/fxlTnzht4EI?si=M9j1RI3Xo0eVINFJ)
 
-Aucun microcontrôleur est utilisé dans ce tutoriel, la switch est connectée à l'actionneur par l'intermédiaire d'une batterie. 
+Aucun microcontrôleur est utilisé dans ce tutoriel, la switch est connectée à l'actionneur par l'intermédiaire d'une batterie. Selon mes observations le fonctionnement reste similaire.
