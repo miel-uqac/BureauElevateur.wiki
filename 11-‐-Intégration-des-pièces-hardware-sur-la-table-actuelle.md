@@ -2,11 +2,13 @@
 Cette page à pour but de documenter les méthodes d'intégration des pièces d'hardware (Microcontroleur, limit switch, interrupteur monter/descendre, actionneur linéaire) sur le bureau élévateur.
 
 # Plan de la table existante
-Ici on voit le plan de la table actuelle (
+Ici on voit le plan de la table actuelle 
 <img width="498" height="431" alt="{90E510AB-7B07-4B86-B402-C8A236178407}" src="https://github.com/user-attachments/assets/90bd29ad-6730-4c07-bb97-a488775a0765" />
 
 # Plan de la même table (version électrique)
 La compagnie PrimeCables vend la même table élévatrice mais en version électronique. Cela peut nous permettre de déterminer où placer les pièces hardware.
+
+Lien : [Table électrique](https://www.primecables.ca/p-382024-cab-pc-08044-electric-height-adjustable-sit-stand-desk-converter-primecables?)
 
 <img width="1270" height="530" alt="{666D2295-350A-41A6-8A52-9F4BF4604AF1}" src="https://github.com/user-attachments/assets/f10af276-c743-4cd1-b998-ce3938548424" />
 
