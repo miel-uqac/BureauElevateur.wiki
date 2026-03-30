@@ -20,3 +20,16 @@ Lien : [Table électrique](https://www.primecables.ca/p-382024-cab-pc-08044-elec
   - L'actionneur est soutenue par une barre traversant entièrement le système à ciseaux de la table. 
 - Les composantes électronique (microcontroleur, H-Bridge, Power-supply) sont contenu dans une boîte au bas de la table
 - Les boutons (montée, descendre) sont située à l'endroit prévu dans le cadre du projet.
+
+## Solutions d'intégration à adopter
+
+### Actionneur linéaire
+Possibilité d'utiliser une barre transversale pour soutenir la tête de l'actionneur. Cela aide probablement à mieux répartir la force exercé sur la table lors de la poussée de l'actionneur.
+
+### Microcontroleur, H-bridge, Power-supply
+Possibilité de contenir les pièces dans une boîte au bas de la table comme montrée sur les images plus haut.
+#### Inconvénient
+- Créer la boîte et son support pour l'intégrer au bas de la table entre les supports parallèles
+
+### Limit switch
+La version électrique de la table ne semble pas utiliser de limit switch externe directement sur la table. L'actionneur contient probablement déjà des limites intégrés ou possède simplement exactement la bonne longueure de tige.
