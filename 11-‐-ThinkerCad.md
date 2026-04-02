@@ -29,7 +29,7 @@ Mes apprentissages :
 - Comment exporter le fichier pour l'imprimer en 3D (.sln)
 
 ## Se familiariser avec Thinkercad 
-On utilise les bases de Thinkercad pour construire un petit modèle de fusée. C'est dans cette partie que les outils sont utilisés comme l'outil mirroir, alignemente et groupement.
+On utilise les bases de Thinkercad pour construire un petit modèle de fusée. C'est dans cette partie que les outils sont utilisés comme l'outil mirroir, alignement et groupement.
 
 <img width="482" height="543" alt="{E6D459C0-1C78-4726-B64E-FA0CDF07B914}" src="https://github.com/user-attachments/assets/45434a34-2c4b-4e1f-a0de-0f0e61bd0d73" />
 
