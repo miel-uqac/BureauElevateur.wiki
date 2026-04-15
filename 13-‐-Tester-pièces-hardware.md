@@ -148,3 +148,6 @@ while True:
         stop()
 
     time.sleep(0.01)
+
+## Tutoriel utile à la compréhension du branchement
+[Linear Actuator Arduino Control using L298N Motor Control Board](https://youtu.be/qLltghqVrvI?si=mmsAY5aQR5qzQ5Yi)
