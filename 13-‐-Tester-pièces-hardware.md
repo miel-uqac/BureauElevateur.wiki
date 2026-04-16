@@ -79,6 +79,9 @@ Les tests ont été réalisés de manière progressive afin d’isoler les diff�
 
 ## 6. Branchement final
 
+<img width="1381" height="901" alt="image" src="https://github.com/user-attachments/assets/4891e232-6003-4623-b430-08a2127a0f92" />
+
+
 ### 6.1 Alimentation
 
 - 12V → borne positive du H-bridge
@@ -148,6 +151,11 @@ while True:
         stop()
 
     time.sleep(0.01)
+```
 
 ## Tutoriel utile à la compréhension du branchement
 [Linear Actuator Arduino Control using L298N Motor Control Board](https://youtu.be/qLltghqVrvI?si=mmsAY5aQR5qzQ5Yi)
+
+[Controlling a linear actuator with an Arduino and motor driver](https://youtu.be/qlKOU57Vi2M?si=m2_085aDVuJwMPWM)
+
+- Ce tutoriel utilise un microcontrôleur Arduino mais les principes de branchement restent similaires à celles appliqué au projet
